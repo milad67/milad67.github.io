@@ -74,12 +74,22 @@
       "url": "https://arxiv.org/abs/2610.26457",
       "datePublished": "2026-10-19"
     },
-    {
-      "@type": "ScholarlyArticle",
-      "name": "Parameter-Efficient Multimodal Brain Tumor Segmentation With Stage-Wise Shared Adapters",
-      "url": "https://arxiv.org/abs/2610.18571",
-      "datePublished": "2026-10-13"
-    }
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters",
+            "url": "https://doi.org/10.1109/ACCESS.2026.3765864",
+            "datePublished": "2026",
+            "isPartOf": {"@type": "Periodical", "name": "IEEE Access"},
+            "pagination": "200608-200622"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation",
+            "url": "https://doi.org/10.21203/rs.3.rs-12203678/v1",
+            "datePublished": "2026-12-22",
+            "creativeWorkStatus": "Preprint",
+            "associatedMedia": {"@type": "DataDownload", "url": "https://doi.org/10.5281/zenodo.25505441"}
+          }
   ]
 }
   </script>
@@ -136,6 +146,7 @@
         <p class="hero-intro">Learning from multimodal images.<br>Building efficient, reliable AI systems.</p>
         <div class="hero-actions" aria-label="Quick links">
           <a href="#publications" class="action-link action-primary"><i class="bi bi-journal-text" aria-hidden="true"></i>Explore publications</a>
+          <a href="assets/cv/Milad_Rostamian_Research_CV.pdf" class="action-link action-light" download><i class="bi bi-download" aria-hidden="true"></i>Research CV (PDF)</a>
           <a href="https://github.com/milad67" class="action-link action-light" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a>
           <a href="#contact" class="action-link action-light"><i class="bi bi-envelope" aria-hidden="true"></i>Contact</a>
         </div>
@@ -147,8 +158,9 @@
       <div class="container">
         <div class="news-heading"><div><p class="section-kicker">Latest updates</p><h2 id="news-title">Research news</h2></div><a href="#publications" class="text-link">View publications <i class="bi bi-arrow-down" aria-hidden="true"></i></a></div>
         <div class="news-list">
+          <article class="news-item"><time datetime="2026-12">Dec 2026</time><p><strong>IEEE Access published our study on shared adapters.</strong> We tested how MRI encoders can share features at multiple stages of brain tumor segmentation. <a href="https://doi.org/10.1109/ACCESS.2026.3765864" target="_blank" rel="noopener noreferrer">Read the article</a></p></article>
+          <article class="news-item"><time datetime="2026-12-22">22 Dec 2026</time><p><strong>Beyond Average Dice is available as a preprint.</strong> Our review examines how missing MRI sequences affect segmentation. <a href="https://doi.org/10.21203/rs.3.rs-12203678/v1" target="_blank" rel="noopener noreferrer">Read the preprint</a> · <a href="https://doi.org/10.5281/zenodo.25505441" target="_blank" rel="noopener noreferrer">Data and code</a></p></article>
           <article class="news-item"><time datetime="2026-10-19">19 Oct 2026</time><p><strong>PMTM is available on arXiv.</strong> Progressive tumor-state memory for segmentation with incomplete MRI modalities. <a href="https://arxiv.org/abs/2610.26457" target="_blank" rel="noopener noreferrer">Read the preprint</a> · <a href="https://github.com/milad67/PMTM" target="_blank" rel="noopener noreferrer">Explore the code</a></p></article>
-          <article class="news-item"><time datetime="2026-10-13">13 Oct 2026</time><p><strong>Our shared-adapter study is available on arXiv.</strong> Parameter-efficient multimodal brain tumor segmentation with BWSA and TG-BWSA. <a href="https://arxiv.org/abs/2610.18571" target="_blank" rel="noopener noreferrer">Read the preprint</a></p></article>
         </div>
       </div>
     </section>
@@ -220,9 +232,56 @@
       <div class="container section-title"><p class="section-kicker">Papers &amp; open research</p><h2 id="publications-title">Publications</h2><p>Selected journal articles, preprints, and conference work. Paper, code, and citation links are collected below.</p></div>
       <div class="container publication-list">
         <h3 class="publication-year">2026 <span>Recent work</span></h3>
-        <article class="publication-card publication-featured" id="paper-pmtm" aria-labelledby="title-pmtm">
+        <article class="publication-card publication-featured" id="paper-tg-bwsa" aria-labelledby="title-tg-bwsa">
+          <a class="publication-image" href="https://doi.org/10.1109/ACCESS.2026.3765864" target="_blank" rel="noopener noreferrer" aria-label="View Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters"><img src="assets/img/placeholder5.png" alt="Shared-adapter architecture for multimodal MRI brain tumor segmentation" loading="lazy" decoding="async" width="440" height="300"></a>
+          <div class="publication-body">
+            <div class="publication-meta"><span class="paper-badge published">Journal article</span><span>IEEE Access · 2026 · Vol. 14, pp. 200608–200622</span></div>
+            <h3 id="title-tg-bwsa">Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters</h3>
+            <p class="paper-authors"><strong>M. Rostamian</strong>, M. Mohammadi, E. Konukoglu, and M. Soryani</p>
+            <p class="paper-description">The adapters share compressed features across MRI encoders. On the BraTS 2023 online validation set, TG-BWSA increased mean Dice by 2.8–7.7 percentage points over the four unmodified backbones.</p>
+            <div class="paper-actions">
+              <a href="https://doi.org/10.1109/ACCESS.2026.3765864" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>Paper</a>
+              <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11856865" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a>
+              <a href="https://github.com/milad67/TG-BWSA" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Code</a>
+              <a href="https://arxiv.org/abs/2610.18571" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>Preprint</a>
+              <details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-tg-bwsa"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-tg-bwsa">@article{rostamian2026sharedadapters,
+  title = {Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters},
+  author = {Rostamian, Milad and Mohammadi, Mohammadreza and Konukoglu, Ender and Soryani, Mohsen},
+  journal = {IEEE Access},
+  year = {2026},
+  volume = {14},
+  pages = {200608--200622},
+  doi = {10.1109/ACCESS.2026.3765864},
+  url = {https://doi.org/10.1109/ACCESS.2026.3765864}
+}</code></pre><a href="assets/citations/tg-bwsa.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details>
+            </div>
+          </div>
+        </article>
+        <article class="publication-card" id="paper-beyond-average-dice" aria-labelledby="title-beyond-average-dice">
+          <a class="publication-image" href="assets/img/beyond-average-dice.png" target="_blank" rel="noopener noreferrer" aria-label="View the evidence map for 66 reports"><img src="assets/img/beyond-average-dice.png" alt="Evidence map of 66 reports by research focus and available comparisons" loading="lazy" decoding="async" width="860" height="860"></a>
+          <div class="publication-body">
+            <div class="publication-meta"><span class="paper-badge preprint">Preprint</span><span>Research Square · 2026</span></div>
+            <h3 id="title-beyond-average-dice">Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation</h3>
+            <p class="paper-authors"><strong>M. Rostamian</strong> and M. Shekari</p>
+            <p class="paper-description">Does a higher Dice score with an MRI sequence missing mean the model depends less on that sequence? We reconstructed 112 Dice profiles from 45 reports to examine this question.</p>
+            <div class="paper-actions">
+              <a href="https://doi.org/10.21203/rs.3.rs-12203678/v1" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>Preprint</a>
+              <a href="https://doi.org/10.5281/zenodo.25505441" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-database" aria-hidden="true"></i>Data</a>
+              <a href="https://github.com/milad67/Beyond-Average-Dice" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Code</a>
+              <details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-beyond-average-dice"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-beyond-average-dice">@misc{rostamian2026beyond,
+  title = {Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation},
+  author = {Rostamian, Milad and Shekari, Motahare},
+  year = {2026},
+  howpublished = {Research Square preprint},
+  doi = {10.21203/rs.3.rs-12203678/v1},
+  url = {https://doi.org/10.21203/rs.3.rs-12203678/v1}
+}</code></pre><a href="assets/citations/beyond-average-dice.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details>
+            </div>
+          </div>
+        </article>
+        <article class="publication-card" id="paper-pmtm" aria-labelledby="title-pmtm">
           <a class="publication-image" href="assets/img/pmtm-figure1.png" target="_blank" rel="noopener noreferrer" aria-label="Open Figure 1: PMTM architecture at full size" title="View Figure 1 at full size"><img src="assets/img/pmtm-figure1.png" alt="Figure 1. PMTM architecture with four modality encoders, progressive tumor-state memory, fusion modules, and a shared decoder" loading="lazy" decoding="async" width="1152" height="676"></a>
-          <div class="publication-body"><div class="publication-meta"><span class="paper-badge preprint">Preprint</span><span>arXiv · 2026</span></div>
+          <div class="publication-body"><div class="publication-meta"><span class="paper-badge preprint">Preprint</span><span>Under review · arXiv · 2026</span></div>
             <h3 id="title-pmtm">Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation</h3><p class="paper-authors"><strong>M. Rostamian</strong>, M. Mohammadi, and M. Soryani</p>
             <p class="paper-description">A progressive tumor state carries evidence across encoder stages to guide segmentation from incomplete sets of MRI modalities.</p>
             <div class="paper-actions"><a href="https://arxiv.org/abs/2610.26457" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>arXiv</a><a href="https://arxiv.org/pdf/2610.26457" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a><a href="https://github.com/milad67/PMTM" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Code</a><details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-pmtm"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-pmtm">@misc{rostamian2026pmtm,
@@ -234,22 +293,6 @@
   primaryClass = {eess.IV},
   url = {https://arxiv.org/abs/2610.26457}
 }</code></pre><a href="assets/citations/pmtm.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details></div>
-          </div>
-        </article>
-        <article class="publication-card" id="paper-tg-bwsa" aria-labelledby="title-tg-bwsa">
-          <a class="publication-image" href="https://arxiv.org/abs/2610.18571" target="_blank" rel="noopener noreferrer" aria-label="View Parameter-Efficient Multimodal Brain Tumor Segmentation With Stage-Wise Shared Adapters"><img src="assets/img/placeholder5.png" alt="Shared-adapter architecture for multimodal MRI brain tumor segmentation" loading="lazy" decoding="async" width="440" height="300"></a>
-          <div class="publication-body"><div class="publication-meta"><span class="paper-badge preprint">Preprint</span><span>arXiv · 2026</span></div>
-            <h3 id="title-tg-bwsa">Parameter-Efficient Multimodal Brain Tumor Segmentation With Stage-Wise Shared Adapters</h3><p class="paper-authors"><strong>M. Rostamian</strong>, M. Mohammadi, E. Konukoglu, and M. Soryani</p>
-            <p class="paper-description">BWSA and its trainable-gated variant share compressed features between modality encoders with a small parameter overhead.</p>
-            <div class="paper-actions"><a href="https://arxiv.org/abs/2610.18571" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>arXiv</a><a href="https://arxiv.org/pdf/2610.18571" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a><a href="https://github.com/milad67/TG-BWSA" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Code</a><details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-tg-bwsa"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-tg-bwsa">@misc{rostamian2026sharedadapters,
-  title = {Parameter-Efficient Multimodal Brain Tumor Segmentation With Stage-Wise Shared Adapters},
-  author = {Rostamian, Milad and Mohammadi, Mohammadreza and Konukoglu, Ender and Soryani, Mohsen},
-  year = {2026},
-  eprint = {2610.18571},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.CV},
-  url = {https://arxiv.org/abs/2610.18571}
-}</code></pre><a href="assets/citations/tg-bwsa.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details></div>
           </div>
         </article>
         <article class="publication-card" id="paper-color-morphology" aria-labelledby="title-color-morphology">
@@ -413,7 +456,7 @@
               <h5>2026</h5>
               <p><em>Iran University of Science and Technology, Tehran, Iran</em></p>
               <ul>
-                <li>Developed <strong>PMTM</strong>, a progressive tumor-state memory framework for brain tumor segmentation with incomplete MRI modalities.</li>
+                <li>Developed <a href="#paper-pmtm"><strong>PMTM</strong></a>, a progressive tumor-state memory framework for brain tumor segmentation with incomplete MRI modalities.</li>
                 <li>Evaluated different modality combinations and conducted baseline comparisons and ablation studies.</li>
               </ul>
             </div>
@@ -423,7 +466,7 @@
               <h5>Sep. 2024 – Mar. 2025</h5>
               <p><em>Computer Vision Lab, ETH Zürich, Switzerland</em></p>
               <ul>
-                <li>Developed <strong>BWSA and TG-BWSA</strong>, parameter-efficient shared adapters for feature sharing across MRI modality encoders.</li>
+                <li>Developed <a href="#paper-tg-bwsa"><strong>BWSA and TG-BWSA</strong></a> to share features across MRI encoders. The study appeared in <em>IEEE Access</em> in 2026.</li>
                 <li>Evaluated segmentation accuracy and parameter efficiency through comparative experiments and ablation studies.</li>
                 <li>Collaborated with Prof. Ender Konukoglu on multimodal brain tumor segmentation.</li>
               </ul>
@@ -467,7 +510,7 @@
               <h4>Reviewer</h4>
               <p><em>Professional Service</em></p>
               <ul>
-                <li>Reviewer for Multimedia Tools and Applications; reviewed 12+ manuscripts in computer vision, image analysis, and deep learning.</li>
+                <li>Completed <a href="https://orcid.org/0000-0002-2196-8948" target="_blank" rel="noopener noreferrer">14 peer reviews recorded in ORCID</a> across four journals, including 11 for <em>Multimedia Tools and Applications</em>.</li>
               </ul>
             </div>
 
