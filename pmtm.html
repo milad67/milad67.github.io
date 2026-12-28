@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PMTM | Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation</title>
+<meta name="description" content="What information should a segmentation model carry from one encoder stage to the next when MRI sequences are missing?">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/images/mr.svg">
+<script>
+  const preferred = window.matchMedia('(prefers-color-scheme: dark)');
+  function setTheme(theme) {
+    const dark = theme === 'dark' || (theme === 'auto' && preferred.matches);
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    document.querySelector('meta[name=theme-color]').content = dark ? '#0d192b' : '#ffffff';
+  }
+  let preference = 'auto';
+  try {
+    const saved = localStorage.getItem('milad.theme');
+    if (['auto', 'light', 'dark'].includes(saved)) preference = saved;
+  } catch {}
+  setTheme(preference);
+</script>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ScholarlyArticle", "@id": "https://milad67.github.io/pmtm.html#paper", "url": "https://milad67.github.io/pmtm.html", "name": "Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation", "headline": "Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation", "description": "What information should a segmentation model carry from one encoder stage to the next when MRI sequences are missing?", "abstract": "Brain tumor segmentation uses complementary magnetic resonance imaging (MRI) sequences, but some sequences may be unavailable in practice. Their absence changes the information available for segmenting different tumor regions. Fusion methods can support different input subsets. However, fusion at several scales does not by itself specify how tumor evidence is retained and updated to guide fusion at later stages. We propose a progressive multi-scale tumor-state memory network (PMTM) for segmentation from any non-empty subset of T1ce, T1, FLAIR, and T2. PMTM maintains a compact state for the current subject across the encoder stages. At each stage, we use assignment maps to pool spatial features into ordered evidence vectors for each available modality. We average these vectors across the available modalities, and a learned gate combines this evidence with the previous state. The updated state guides residual fusion at that stage and is used in the state update at the next stage. A modality-token mixer also models interactions among the available modalities at each stage. We apply semantic supervision to the assignment maps at all four stages. We evaluate PMTM on BraTS2018, BraTS2020, and BraTS2023 GLI across all 15 non-empty modality subsets. Averaged over the three tumor regions and the 15 subsets, PMTM achieves Dice scores of 75.31%, 77.54%, and 80.47% on BraTS2018, BraTS2020, and BraTS2023 GLI, respectively. These scores are higher than those of RobustSeg, RFNet, and mmFormer on each dataset. Component ablations and internal state analysis are performed on BraTS2020.", "sameAs": "https://arxiv.org/abs/2610.26457", "author": [{"@type": "Person", "name": "Milad Rostamian"}, {"@type": "Person", "name": "Mohammadreza Mohammadi"}, {"@type": "Person", "name": "Mohsen Soryani"}], "image": ["https://milad67.github.io/assets/images/pmtm.png"], "inLanguage": "en", "creativeWorkStatus": "Under review", "datePublished": "2026-10-19"}]}</script>
+<script defer src="app.js"></script>
+<link rel="canonical" href="https://milad67.github.io/pmtm.html">
+<meta property="og:url" content="https://milad67.github.io/pmtm.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PMTM | Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation">
+<meta property="og:description" content="What information should a segmentation model carry from one encoder stage to the next when MRI sequences are missing?">
+<meta property="og:image" content="https://milad67.github.io/assets/images/pmtm.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="study" id="study-top">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+<symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-ArrowDown" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="i-ArrowUp" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+<symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="i-Mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+<symbol id="i-MapPin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-GraduationCap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-BookOpen" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-Landmark" viewBox="0 0 24 24"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></symbol>
+<symbol id="i-Building2" viewBox="0 0 24 24"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></symbol>
+<symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+<symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="i-FileText" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+<symbol id="i-CalendarDays" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></symbol>
+<symbol id="i-Filter" viewBox="0 0 24 24"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"/></symbol>
+<symbol id="i-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+<symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-Maximize2" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></symbol>
+<symbol id="i-Quote" viewBox="0 0 24 24"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></symbol>
+<symbol id="i-Check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-Copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+<symbol id="i-CodeXml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+<symbol id="i-Database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+<symbol id="i-ExternalLink" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+<symbol id="i-ArrowDownToLine" viewBox="0 0 24 24"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></symbol>
+<symbol id="i-Clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol>
+<symbol id="i-Layers3" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-ScanLine" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></symbol>
+<symbol id="i-BrainCircuit" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M9 13a4.5 4.5 0 0 0 3-4"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M12 13h4"/><path d="M12 18h6a2 2 0 0 1 2 2v1"/><path d="M12 8h8"/><path d="M16 8V5a2 2 0 0 1 2-2"/><circle cx="16" cy="13" r=".5"/><circle cx="18" cy="3" r=".5"/><circle cx="20" cy="21" r=".5"/><circle cx="20" cy="8" r=".5"/></symbol>
+<symbol id="i-Cpu" viewBox="0 0 24 24"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+<symbol id="i-Network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+<symbol id="i-Smartphone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+<symbol id="i-BriefcaseBusiness" viewBox="0 0 24 24"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+<symbol id="i-NotebookPen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></symbol>
+<symbol id="i-ScrollText" viewBox="0 0 24 24"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></symbol>
+<symbol id="i-Library" viewBox="0 0 24 24"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></symbol>
+<symbol id="i-Globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+<symbol id="i-Newspaper" viewBox="0 0 24 24"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></symbol>
+<symbol id="i-Presentation" viewBox="0 0 24 24"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></symbol>
+<symbol id="i-Microscope" viewBox="0 0 24 24"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></symbol>
+<symbol id="i-BookMarked" viewBox="0 0 24 24"><path d="M10 2v8l3-3 3 3V2"/><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></symbol>
+<symbol id="i-Award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></symbol>
+<symbol id="i-MonitorCog" viewBox="0 0 24 24"><path d="M12 17v4"/><path d="m14.305 7.53.923-.382"/><path d="m15.228 4.852-.923-.383"/><path d="m16.852 3.228-.383-.924"/><path d="m16.852 8.772-.383.923"/><path d="m19.148 3.228.383-.924"/><path d="m19.53 9.696-.382-.924"/><path d="m20.772 4.852.924-.383"/><path d="m20.772 7.148.924.383"/><path d="M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M8 21h8"/><circle cx="18" cy="6" r="3"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 1 1 11 3a7 7 0 0 0 9.9 10Z"/></symbol>
+</svg><header><div class="wrap bar">
+<a class="logo" href="index.html#home" aria-label="Milad Rostamian home"><img alt="" src="assets/images/mr.svg" width="46" height="32"><span>Milad Rostamian</span></a>
+<nav aria-label="Main" id="nav"><a href="index.html#home">Home</a><a href="index.html#research" aria-current="location">Research</a><a href="index.html#publications">Publications</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></nav>
+<div class="tools"><label class="mode" title="Color theme"><svg class="icon" aria-hidden="true"><use href="#i-Moon"/></svg><svg class="icon" aria-hidden="true"><use href="#i-Sun"/></svg><select id="theme" aria-label="Color theme"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><a href="assets/cv/Milad_Rostamian_Research_CV.pdf" class="cv btn" download><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg><span><span class="download-text">Download </span>CV</span></a><button class="toggle" type="button" aria-expanded="false" aria-label="Menu" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-Menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+</div></header>
+<main id="main">
+ <section class="study-intro"><div class="wrap"><a class="more return" href="index.html#highlights">← Research highlights</a>
+ <div class="meta"><span class="status review">Under review</span><b>arXiv</b><span>2610.26457 · 2026</span></div><h1>Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation</h1><p class="authors">Milad Rostamian · Mohammadreza Mohammadi · Mohsen Soryani</p><div class="resources"><a href="https://arxiv.org/abs/2610.26457" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>arXiv</a><a href="https://arxiv.org/pdf/2610.26457" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-FileText"/></svg>PDF</a><a href="https://github.com/milad67/PMTM" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-CodeXml"/></svg>Code</a>
+ <a href="https://scholar.google.com/scholar?q=%22Progressive%20multi-scale%20tumor-state%20memory%20for%20incomplete%20multimodal%20brain%20tumor%20segmentation%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-pmtm" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
+ 
+ </div>
+ <template id="bib-pmtm">@misc{rostamian2026pmtm,
+  title = {Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation},
+  author = {Rostamian, Milad and Mohammadi, Mohammadreza and Soryani, Mohsen},
+  year = {2026},
+  eprint = {2610.26457},
+  archivePrefix = {arXiv},
+  primaryClass = {eess.IV},
+  url = {https://arxiv.org/abs/2610.26457}
+}
+</template></div></section>
+ <div class="wrap study-body"><div class="story"><h2>What information should a segmentation model carry from one encoder stage to the next when MRI sequences are missing?</h2><p>At each stage, PMTM pools spatial features into evidence vectors for each available MRI sequence. A learned gate combines their average with the previous tumor state. The updated state guides fusion at the current stage and passes to the next stage.</p>
+ <h3>Results</h3><p>We evaluated all 15 nonempty combinations of T1, contrast-enhanced T1, T2, and FLAIR. Mean Dice across the three tumor regions and all input combinations was 75.31% on BraTS 2018, 77.54% on BraTS 2020, and 80.47% on BraTS 2023 GLI.</p><p>These averages combine complete and incomplete examinations. The contribution of each model component was evaluated separately on BraTS 2020.</p>
+ <details><summary>Full abstract <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"/></svg></summary><p>Brain tumor segmentation uses complementary magnetic resonance imaging (MRI) sequences, but some sequences may be unavailable in practice. Their absence changes the information available for segmenting different tumor regions. Fusion methods can support different input subsets. However, fusion at several scales does not by itself specify how tumor evidence is retained and updated to guide fusion at later stages. We propose a progressive multi-scale tumor-state memory network (PMTM) for segmentation from any non-empty subset of T1ce, T1, FLAIR, and T2. PMTM maintains a compact state for the current subject across the encoder stages. At each stage, we use assignment maps to pool spatial features into ordered evidence vectors for each available modality. We average these vectors across the available modalities, and a learned gate combines this evidence with the previous state. The updated state guides residual fusion at that stage and is used in the state update at the next stage. A modality-token mixer also models interactions among the available modalities at each stage. We apply semantic supervision to the assignment maps at all four stages. We evaluate PMTM on BraTS2018, BraTS2020, and BraTS2023 GLI across all 15 non-empty modality subsets. Averaged over the three tumor regions and the 15 subsets, PMTM achieves Dice scores of 75.31%, 77.54%, and 80.47% on BraTS2018, BraTS2020, and BraTS2023 GLI, respectively. These scores are higher than those of RobustSeg, RFNet, and mmFormer on each dataset. Component ablations and internal state analysis are performed on BraTS2020.</p></details></div>
+ <div class="gallery"><figure><button class="plate" data-figure="assets/images/pmtm.png" data-caption="PMTM updates a tumor-state memory across four encoder stages." aria-label="Enlarge figure 1"><img src="assets/images/pmtm.png" alt="PMTM updates a tumor-state memory across four encoder stages."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button><figcaption>PMTM updates a tumor-state memory across four encoder stages.</figcaption></figure></div></div>
+ <div class="wrap onward"><a class="more" href="index.html#paper-pmtm">Publication entry</a><a class="more" href="beyond-average-dice.html">Beyond Average Dice <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a></div>
+ </main><footer id="contact"><div class="wrap">
+<div class="connect"><div><h2>Contact</h2><p>I am open to postdoctoral opportunities in medical image analysis and multimodal learning. Please email me about positions or research collaborations.</p><span><svg class="icon" aria-hidden="true"><use href="#i-MapPin"/></svg> Tehran, Iran</span></div>
+<div class="email"><a href="mailto:milad_rostamian@comp.iust.ac.ir" class="" ><svg class="icon" aria-hidden="true"><use href="#i-Mail"/></svg>milad_rostamian@comp.iust.ac.ir</a><a href="mailto:milad.chessmaster@gmail.com" class="" ><svg class="icon" aria-hidden="true"><use href="#i-Mail"/></svg>milad.chessmaster@gmail.com</a><div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i6WfrQ4AAAAJ" class="" target="_blank" rel="noopener noreferrer" >Google Scholar</a><a href="https://github.com/milad67" class="" target="_blank" rel="noopener noreferrer" >GitHub</a><a href="https://www.linkedin.com/in/milad-rostamian-659366148/" class="" target="_blank" rel="noopener noreferrer" >LinkedIn</a><a href="https://orcid.org/0000-0002-2196-8948" class="" target="_blank" rel="noopener noreferrer" >ORCID</a><a href="https://www.researchgate.net/profile/Milad-Rostamian" class="" target="_blank" rel="noopener noreferrer" >ResearchGate</a></div></div></div>
+<div class="ending">© 2026 Milad Rostamian<a href="#study-top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-ArrowUp"/></svg></a></div>
+</div></footer>
+<dialog id="citation" aria-labelledby="cite-title">
+<div class="dialog-head"><h3 id="cite-title">BibTeX citation</h3><button data-close aria-label="Close dialog"><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+<pre><code></code></pre><div class="cite-actions"><button class="btn primary" id="copy"><svg class="icon" aria-hidden="true"><use href="#i-Copy"/></svg><span aria-live="polite">Copy BibTeX</span></button><a id="save-bib" class="more" download><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg> Download .bib</a></div>
+</dialog>
+<dialog id="preview" aria-labelledby="figure-title"><div class="dialog-head"><h3 id="figure-title">Research figure</h3><button data-close aria-label="Close dialog"><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+<div class="stage"><img alt=""></div><div class="caption"><p></p><button class="more" id="zoom">Zoom in</button></div></dialog>
+<a href="#study-top" class="to-top" hidden aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUp"/></svg></a></body></html>

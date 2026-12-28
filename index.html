@@ -1,250 +1,148 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Milad Rostamian | AI Researcher</title>
-  <meta name="description" content="Milad Rostamian, Ph.D. Candidate in AI at IUST. Research in medical image analysis, multimodal learning, efficient model adaptation, and computer vision. Explore papers, code, and research projects.">
-  <meta name="keywords" content="Milad Rostamian, Artificial Intelligence, Computer Vision, Medical Image Analysis, Brain Tumor Segmentation, Deep Learning, Multimodal Learning, Self-Supervised Learning, LLM, PyTorch, IUST, ETH Zurich">
-
-  <link rel="canonical" href="https://milad67.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Milad Rostamian">
-  <meta property="og:title" content="Milad Rostamian | AI Researcher">
-  <meta property="og:description" content="Milad Rostamian, Ph.D. Candidate in AI at IUST. Research in medical image analysis, multimodal learning, efficient model adaptation, and computer vision. Explore papers, code, and research projects.">
-  <meta property="og:url" content="https://milad67.github.io/">
-  <meta property="og:image" content="https://milad67.github.io/assets/img/hero-bg.jpg">
-  <meta property="og:image:alt" content="Riverside landscape with mountains from Milad Rostamian's research homepage">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Milad Rostamian | AI Researcher">
-  <meta name="twitter:description" content="Milad Rostamian, Ph.D. Candidate in AI at IUST. Research in medical image analysis, multimodal learning, efficient model adaptation, and computer vision. Explore papers, code, and research projects.">
-  <meta name="twitter:image" content="https://milad67.github.io/assets/img/hero-bg.jpg">
-  <meta name="theme-color" content="#040b14">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Raleway:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-  <link href="assets/css/research.css?v=20261020c" rel="stylesheet">
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://milad67.github.io/#person",
-  "name": "Milad Rostamian",
-  "url": "https://milad67.github.io/",
-  "image": "https://milad67.github.io/assets/img/profile.jpg",
-  "jobTitle": "Ph.D. Candidate in Artificial Intelligence",
-  "affiliation": {
-    "@type": "CollegeOrUniversity",
-    "name": "Iran University of Science and Technology"
-  },
-  "sameAs": [
-    "https://github.com/milad67",
-    "https://orcid.org/0000-0002-2196-8948",
-    "https://scholar.google.com/citations?user=i6WfrQ4AAAAJ"
-  ],
-  "knowsAbout": [
-    "Medical image analysis",
-    "Computer vision",
-    "Multimodal learning",
-    "Self-supervised learning",
-    "Efficient model adaptation"
-  ],
-  "subjectOf": [
-    {
-      "@type": "ScholarlyArticle",
-      "name": "Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation",
-      "url": "https://arxiv.org/abs/2610.26457",
-      "datePublished": "2026-10-19"
-    },
-          {
-            "@type": "ScholarlyArticle",
-            "name": "Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters",
-            "url": "https://doi.org/10.1109/ACCESS.2026.3765864",
-            "datePublished": "2026",
-            "isPartOf": {"@type": "Periodical", "name": "IEEE Access"},
-            "pagination": "200608-200622"
-          },
-          {
-            "@type": "ScholarlyArticle",
-            "name": "Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation",
-            "url": "https://doi.org/10.21203/rs.3.rs-12203678/v1",
-            "datePublished": "2026-12-22",
-            "creativeWorkStatus": "Preprint",
-            "associatedMedia": {"@type": "DataDownload", "url": "https://doi.org/10.5281/zenodo.25505441"}
-          }
-  ]
-}
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milad Rostamian · Medical Image Analysis &amp; Computer Vision</title>
+<meta name="description" content="Milad Rostamian, Ph.D. candidate at IUST and former research intern at ETH Zürich. Research on multimodal MRI, brain tumor segmentation and computer vision.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/images/mr.svg">
+<script>
+  const preferred = window.matchMedia('(prefers-color-scheme: dark)');
+  function setTheme(theme) {
+    const dark = theme === 'dark' || (theme === 'auto' && preferred.matches);
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    document.querySelector('meta[name=theme-color]').content = dark ? '#0d192b' : '#ffffff';
+  }
+  let preference = 'auto';
+  try {
+    const saved = localStorage.getItem('milad.theme');
+    if (['auto', 'light', 'dark'].includes(saved)) preference = saved;
+  } catch {}
+  setTheme(preference);
+</script>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "name": "Milad Rostamian", "jobTitle": "Ph.D. Candidate in Artificial Intelligence", "affiliation": {"@type": "CollegeOrUniversity", "name": "Iran University of Science and Technology"}, "sameAs": ["https://scholar.google.com/citations?hl=en&user=i6WfrQ4AAAAJ", "https://github.com/milad67", "https://www.linkedin.com/in/milad-rostamian-659366148/", "https://orcid.org/0000-0002-2196-8948", "https://www.researchgate.net/profile/Milad-Rostamian"], "subjectOf": [{"@type": "ScholarlyArticle", "name": "Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters", "url": "https://doi.org/10.1109/ACCESS.2026.3765864", "datePublished": "2026"}, {"@type": "ScholarlyArticle", "name": "Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation", "url": "https://arxiv.org/abs/2610.26457", "datePublished": "2026"}, {"@type": "ScholarlyArticle", "name": "Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation", "url": "https://doi.org/10.21203/rs.3.rs-12203678/v1", "datePublished": "2026"}, {"@type": "ScholarlyArticle", "name": "Designing an Adaptive Color Morphology Operator for Exudates and Microaneurysms Detection in Color Fundus Images", "url": "https://doi.org/10.1109/ACCESS.2026.3680927", "datePublished": "2026"}, {"@type": "ScholarlyArticle", "name": "A CNN–Bi-LSTM Pipeline and Open FSW Dataset for Freestyle Wrestling Action Recognition", "url": "https://doi.org/10.1038/s41598-026-44782-0", "datePublished": "2026"}, {"@type": "ScholarlyArticle", "name": "Brain Tumor Segmentation from MRI Using FCM Clustering, Morphological Reconstruction, and Active Contour", "url": "https://doi.org/10.1007/s11042-023-17233-5", "datePublished": "2024"}, {"@type": "ScholarlyArticle", "name": "Use Portable Devices for Imaging and Automatic Detection of Diabetic Retinopathy", "url": "https://www.researchgate.net/publication/360306704"}, {"@type": "ScholarlyArticle", "name": "Presenting an Adaptive Color Morphology Method for Detecting Diabetic Retinopathy Lesions in Retinal Color Images", "url": "https://civilica.com/doc/1129975"}], "@id": "https://milad67.github.io/#milad", "url": "https://milad67.github.io/", "image": "https://milad67.github.io/assets/images/milad-21.png", "knowsAbout": ["Medical image analysis", "Multimodal learning", "Computer vision", "Brain tumor segmentation"]}, {"@type": "ProfilePage", "url": "https://milad67.github.io/", "mainEntity": {"@id": "https://milad67.github.io/#milad"}}, {"@type": "ScholarlyArticle", "@id": "https://milad67.github.io/tg-bwsa.html#paper", "url": "https://milad67.github.io/tg-bwsa.html", "name": "Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters", "headline": "Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters", "description": "How can MRI encoders share features without duplicating an entire fusion network at each stage?", "abstract": "Different MRI modalities reveal different parts of a brain tumor. Segmentation models combine information from these modalities to outline tumor regions. Many models use a separate encoder for each modality. However, exchanging features among these encoders at several stages can increase model complexity. We introduce the Block-Wise Shared Adapter (BWSA), which combines compressed features from the modality encoders in a shared path and returns adapted features to each stream. In its fixed-blending form, BWSA adds the adapted features to the original features. Its trainable-gated variant (TG-BWSA) instead learns separate weights for the original and adapted features at each modality and encoder stage. We evaluate both variants on BraTS 2020 and BraTS 2023 with four segmentation backbones. On the official BraTS 2023 online validation set, BWSA increases average Dice by 1.3–7.6 percentage points relative to the corresponding unmodified backbones. TG-BWSA increases it by 2.8–7.7 points. Both variants add approximately 0.85–3.73% parameters and reduce average HD95 relative to the unmodified backbones. We also tested the RFNet models on BraTS 2023 after training them only on BraTS 2020. Both adapter variants had higher mean Dice than RFNet without an adapter.", "sameAs": "https://doi.org/10.1109/ACCESS.2026.3765864", "author": [{"@type": "Person", "name": "Milad Rostamian"}, {"@type": "Person", "name": "Mohammadreza Mohammadi"}, {"@type": "Person", "name": "Ender Konukoglu"}, {"@type": "Person", "name": "Mohsen Soryani"}], "image": ["https://milad67.github.io/assets/images/tg-bwsa.png", "https://milad67.github.io/assets/images/segmentation.png"], "inLanguage": "en", "creativeWorkStatus": "Published", "identifier": "doi:10.1109/ACCESS.2026.3765864", "datePublished": "2026", "isPartOf": {"@type": "Periodical", "name": "IEEE Access"}, "pagination": "200608–200622"}, {"@type": "ScholarlyArticle", "@id": "https://milad67.github.io/pmtm.html#paper", "url": "https://milad67.github.io/pmtm.html", "name": "Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation", "headline": "Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation", "description": "What information should a segmentation model carry from one encoder stage to the next when MRI sequences are missing?", "abstract": "Brain tumor segmentation uses complementary magnetic resonance imaging (MRI) sequences, but some sequences may be unavailable in practice. Their absence changes the information available for segmenting different tumor regions. Fusion methods can support different input subsets. However, fusion at several scales does not by itself specify how tumor evidence is retained and updated to guide fusion at later stages. We propose a progressive multi-scale tumor-state memory network (PMTM) for segmentation from any non-empty subset of T1ce, T1, FLAIR, and T2. PMTM maintains a compact state for the current subject across the encoder stages. At each stage, we use assignment maps to pool spatial features into ordered evidence vectors for each available modality. We average these vectors across the available modalities, and a learned gate combines this evidence with the previous state. The updated state guides residual fusion at that stage and is used in the state update at the next stage. A modality-token mixer also models interactions among the available modalities at each stage. We apply semantic supervision to the assignment maps at all four stages. We evaluate PMTM on BraTS2018, BraTS2020, and BraTS2023 GLI across all 15 non-empty modality subsets. Averaged over the three tumor regions and the 15 subsets, PMTM achieves Dice scores of 75.31%, 77.54%, and 80.47% on BraTS2018, BraTS2020, and BraTS2023 GLI, respectively. These scores are higher than those of RobustSeg, RFNet, and mmFormer on each dataset. Component ablations and internal state analysis are performed on BraTS2020.", "sameAs": "https://arxiv.org/abs/2610.26457", "author": [{"@type": "Person", "name": "Milad Rostamian"}, {"@type": "Person", "name": "Mohammadreza Mohammadi"}, {"@type": "Person", "name": "Mohsen Soryani"}], "image": ["https://milad67.github.io/assets/images/pmtm.png"], "inLanguage": "en", "creativeWorkStatus": "Under review", "datePublished": "2026-10-19"}, {"@type": "ScholarlyArticle", "@id": "https://milad67.github.io/beyond-average-dice.html#paper", "url": "https://milad67.github.io/beyond-average-dice.html", "name": "Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation", "headline": "Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation", "description": "Does a higher Dice score with an MRI sequence missing mean that a model depends less on that sequence?", "abstract": "A gain in brain tumor segmentation accuracy with a missing magnetic resonance imaging (MRI) sequence does not establish reduced dependence on that sequence. We compare baseline and modified models with and without the sequence. We distinguish the loss on removal from a complete examination from the mean contribution across seven sets of remaining sequences. We classified sequence interactions along four axes and reconstructed 112 Dice profiles from 45 of 66 core reports. None of 42 candidate tests of fusion operators documented all assessed matching conditions. Only one documented use of the same test cases. In 36 of 38 main profiles, the mean contribution of contrast-enhanced T1 to enhancing-tumor Dice exceeded the loss on removal from a complete examination. A supplementary search extended the paired analysis to 54 comparisons from 19 reports. Of 25 comparisons with gains on all 15 input sets, ten showed a larger penalty for withholding contrast-enhanced T1. All four increases above one point involved identical baseline profiles across reports (three) or within one report (one). Excluding repeated baselines left 11 comparisons with gains on every set. Three showed increases of 0.10 to 0.36 points. Our checklist specifies the four scores and evaluation conditions needed to assess changes in sequence dependence.", "sameAs": "https://doi.org/10.21203/rs.3.rs-12203678/v1", "author": [{"@type": "Person", "name": "Milad Rostamian"}, {"@type": "Person", "name": "Motahare Shekari"}], "image": ["https://milad67.github.io/assets/images/dependence.png", "https://milad67.github.io/assets/images/comparisons.png", "https://milad67.github.io/assets/images/evidence.png"], "inLanguage": "en", "creativeWorkStatus": "Preprint", "identifier": "doi:10.21203/rs.3.rs-12203678/v1", "datePublished": "2026-12-22"}]}</script>
+<script defer src="app.js"></script>
+<link rel="canonical" href="https://milad67.github.io/">
+<meta property="og:url" content="https://milad67.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Milad Rostamian · Medical Image Analysis &amp; Computer Vision">
+<meta property="og:description" content="Milad Rostamian, Ph.D. candidate at IUST and former research intern at ETH Zürich. Research on multimodal MRI, brain tumor segmentation and computer vision.">
+<meta property="og:image" content="https://milad67.github.io/assets/images/milad-21.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
-
-<body class="index-page">
-
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <header id="header" class="header dark-background d-flex flex-column">
-    <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Open navigation" aria-controls="navmenu" aria-expanded="false"></button>
-
-    <div class="profile-img">
-      <img src="assets/img/profile.jpg" alt="Milad Rostamian" class="img-fluid rounded-circle">
-    </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <span class="sitename">Milad Rostamian</span>
-    </a>
-
-    <div class="social-links text-center">
-      <a href="mailto:milad.chessmaster@gmail.com" class="email" title="Email" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
-      <a href="https://github.com/milad67" target="_blank" rel="noopener noreferrer" class="github" title="GitHub" aria-label="GitHub"><i class="bi bi-github"></i></a>
-      <a href="https://scholar.google.com/citations?hl=en&user=i6WfrQ4AAAAJ" target="_blank" rel="noopener noreferrer" class="google-scholar" title="Google Scholar" aria-label="Google Scholar"><i class="bi bi-mortarboard"></i></a>
-      <a href="https://www.researchgate.net/profile/Milad-Rostamian" target="_blank" rel="noopener noreferrer" class="researchgate" title="ResearchGate" aria-label="ResearchGate"><i class="bi bi-journal-text"></i></a>
-      <a href="https://orcid.org/0000-0002-2196-8948" target="_blank" rel="noopener noreferrer" class="orcid" title="ORCID" aria-label="ORCID"><i class="bi bi-person-badge"></i></a>
-      <a href="https://ir.linkedin.com/in/milad-rostamian-659366148" target="_blank" rel="noopener noreferrer" class="linkedin" title="LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-    </div>
-
-    <nav id="navmenu" class="navmenu" aria-label="Main navigation">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon" aria-hidden="true"></i>Home</a></li>
-        <li><a href="#news"><i class="bi bi-megaphone navicon" aria-hidden="true"></i>News</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon" aria-hidden="true"></i>About</a></li>
-        <li><a href="#publications"><i class="bi bi-journal-text navicon" aria-hidden="true"></i>Publications</a></li>
-        <li><a href="#skills"><i class="bi bi-gear navicon" aria-hidden="true"></i>Skills</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon" aria-hidden="true"></i>Resume</a></li>
-        <li><a href="#projects"><i class="bi bi-window-stack navicon" aria-hidden="true"></i>Projects</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon" aria-hidden="true"></i>Contact</a></li>
-      </ul>
-    </nav>
-
-  </header>
-
-  <main class="main" id="main-content">
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background" aria-labelledby="hero-title">
-      <img src="assets/img/hero-bg.jpg" alt="" class="hero-background" fetchpriority="high" decoding="async">
-      <div class="container hero-content">
-        <p class="hero-eyebrow">AI research · Medical imaging · Computer vision</p>
-        <h1 id="hero-title">Milad Rostamian</h1>
-        <p class="hero-role">Ph.D. Candidate in Artificial Intelligence</p>
-        <p class="hero-intro">Learning from multimodal images.<br>Building efficient, reliable AI systems.</p>
-        <div class="hero-actions" aria-label="Quick links">
-          <a href="#publications" class="action-link action-primary"><i class="bi bi-journal-text" aria-hidden="true"></i>Explore publications</a>
-          <a href="assets/cv/Milad_Rostamian_Research_CV.pdf" class="action-link action-light" download><i class="bi bi-download" aria-hidden="true"></i>Research CV (PDF)</a>
-          <a href="https://github.com/milad67" class="action-link action-light" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a>
-          <a href="#contact" class="action-link action-light"><i class="bi bi-envelope" aria-hidden="true"></i>Contact</a>
-        </div>
-      </div>
-    </section><!-- /Hero Section -->
-
-
-    <section id="news" class="news section" aria-labelledby="news-title">
-      <div class="container">
-        <div class="news-heading"><div><p class="section-kicker">Latest updates</p><h2 id="news-title">Research news</h2></div><a href="#publications" class="text-link">View publications <i class="bi bi-arrow-down" aria-hidden="true"></i></a></div>
-        <div class="news-list">
-          <article class="news-item"><time datetime="2026-12">Dec 2026</time><p><strong>IEEE Access published our study on shared adapters.</strong> We tested how MRI encoders can share features at multiple stages of brain tumor segmentation. <a href="https://doi.org/10.1109/ACCESS.2026.3765864" target="_blank" rel="noopener noreferrer">Read the article</a></p></article>
-          <article class="news-item"><time datetime="2026-12-22">22 Dec 2026</time><p><strong>Beyond Average Dice is available as a preprint.</strong> Our review examines how missing MRI sequences affect segmentation. <a href="https://doi.org/10.21203/rs.3.rs-12203678/v1" target="_blank" rel="noopener noreferrer">Read the preprint</a> · <a href="https://doi.org/10.5281/zenodo.25505441" target="_blank" rel="noopener noreferrer">Data and code</a></p></article>
-          <article class="news-item"><time datetime="2026-10-19">19 Oct 2026</time><p><strong>PMTM is available on arXiv.</strong> Progressive tumor-state memory for segmentation with incomplete MRI modalities. <a href="https://arxiv.org/abs/2610.26457" target="_blank" rel="noopener noreferrer">Read the preprint</a> · <a href="https://github.com/milad67/PMTM" target="_blank" rel="noopener noreferrer">Explore the code</a></p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-        <p>
-          I am a Ph.D. Candidate in Artificial Intelligence at the Iran University of Science and Technology (IUST).
-          My research focuses on medical image analysis, computer vision, multimodal learning, self-supervised learning,
-          and efficient deep learning methods for robust visual understanding.
-        </p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
-
-          <div class="col-lg-4">
-            <img src="assets/img/profile.jpg" class="img-fluid" alt="Milad Rostamian">
-          </div>
-
-          <div class="col-lg-8 content">
-            <h2>AI Researcher | Computer Vision &amp; Medical Image Analysis</h2>
-
-            <p class="fst-italic py-3">
-              My Ph.D. research investigates brain tumor image segmentation using combined CNN–Transformer architectures,
-              self-supervised learning, and robust deep learning strategies for multimodal MRI analysis.
-            </p>
-
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Affiliation:</strong> <span>Iran University of Science and Technology (IUST)</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Position:</strong> <span>Ph.D. Candidate in Artificial Intelligence</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Research Visit:</strong> <span>Computer Vision Lab, ETH Zürich</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Location:</strong> <span>Tehran, Iran</span></li>
-                </ul>
-              </div>
-
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Main Areas:</strong> <span>AI, Computer Vision, Medical Imaging</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Tools:</strong> <span>Python, PyTorch, TensorFlow, OpenCV</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Research:</strong> <span>Multimodal Learning, Self-Supervised Learning</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>milad.chessmaster@gmail.com</span></li>
-                </ul>
-              </div>
-            </div>
-
-            <p class="py-3">
-              I am interested in developing reliable and reproducible AI systems for medical image analysis,
-              visual recognition, and document intelligence. My recent work also includes LLM-based systems,
-              parameter-efficient fine-tuning, and applied AI solutions for real-world decision-support tasks.
-            </p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /About Section -->
-
-    <!-- Publications Section -->
-    <section id="publications" class="publications section light-background" aria-labelledby="publications-title">
-      <div class="container section-title"><p class="section-kicker">Papers &amp; open research</p><h2 id="publications-title">Publications</h2><p>Selected journal articles, preprints, and conference work. Paper, code, and citation links are collected below.</p></div>
-      <div class="container publication-list">
-        <h3 class="publication-year">2026 <span>Recent work</span></h3>
-        <article class="publication-card publication-featured" id="paper-tg-bwsa" aria-labelledby="title-tg-bwsa">
-          <a class="publication-image" href="https://doi.org/10.1109/ACCESS.2026.3765864" target="_blank" rel="noopener noreferrer" aria-label="View Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters"><img src="assets/img/placeholder5.png" alt="Shared-adapter architecture for multimodal MRI brain tumor segmentation" loading="lazy" decoding="async" width="440" height="300"></a>
-          <div class="publication-body">
-            <div class="publication-meta"><span class="paper-badge published">Journal article</span><span>IEEE Access · 2026 · Vol. 14, pp. 200608–200622</span></div>
-            <h3 id="title-tg-bwsa">Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters</h3>
-            <p class="paper-authors"><strong>M. Rostamian</strong>, M. Mohammadi, E. Konukoglu, and M. Soryani</p>
-            <p class="paper-description">The adapters share compressed features across MRI encoders. On the BraTS 2023 online validation set, TG-BWSA increased mean Dice by 2.8–7.7 percentage points over the four unmodified backbones.</p>
-            <div class="paper-actions">
-              <a href="https://doi.org/10.1109/ACCESS.2026.3765864" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>Paper</a>
-              <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11856865" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a>
-              <a href="https://github.com/milad67/TG-BWSA" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Code</a>
-              <a href="https://arxiv.org/abs/2610.18571" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>Preprint</a>
-              <details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-tg-bwsa"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-tg-bwsa">@article{rostamian2026sharedadapters,
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+<symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-ArrowDown" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="i-ArrowUp" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+<symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="i-Mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+<symbol id="i-MapPin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-GraduationCap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-BookOpen" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-Landmark" viewBox="0 0 24 24"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></symbol>
+<symbol id="i-Building2" viewBox="0 0 24 24"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></symbol>
+<symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+<symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="i-FileText" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+<symbol id="i-CalendarDays" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></symbol>
+<symbol id="i-Filter" viewBox="0 0 24 24"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"/></symbol>
+<symbol id="i-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+<symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-Maximize2" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></symbol>
+<symbol id="i-Quote" viewBox="0 0 24 24"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></symbol>
+<symbol id="i-Check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-Copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+<symbol id="i-CodeXml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+<symbol id="i-Database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+<symbol id="i-ExternalLink" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+<symbol id="i-ArrowDownToLine" viewBox="0 0 24 24"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></symbol>
+<symbol id="i-Clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol>
+<symbol id="i-Layers3" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-ScanLine" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></symbol>
+<symbol id="i-BrainCircuit" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M9 13a4.5 4.5 0 0 0 3-4"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M12 13h4"/><path d="M12 18h6a2 2 0 0 1 2 2v1"/><path d="M12 8h8"/><path d="M16 8V5a2 2 0 0 1 2-2"/><circle cx="16" cy="13" r=".5"/><circle cx="18" cy="3" r=".5"/><circle cx="20" cy="21" r=".5"/><circle cx="20" cy="8" r=".5"/></symbol>
+<symbol id="i-Cpu" viewBox="0 0 24 24"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+<symbol id="i-Network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+<symbol id="i-Smartphone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+<symbol id="i-BriefcaseBusiness" viewBox="0 0 24 24"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+<symbol id="i-NotebookPen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></symbol>
+<symbol id="i-ScrollText" viewBox="0 0 24 24"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></symbol>
+<symbol id="i-Library" viewBox="0 0 24 24"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></symbol>
+<symbol id="i-Globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+<symbol id="i-Newspaper" viewBox="0 0 24 24"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></symbol>
+<symbol id="i-Presentation" viewBox="0 0 24 24"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></symbol>
+<symbol id="i-Microscope" viewBox="0 0 24 24"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></symbol>
+<symbol id="i-BookMarked" viewBox="0 0 24 24"><path d="M10 2v8l3-3 3 3V2"/><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></symbol>
+<symbol id="i-Award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></symbol>
+<symbol id="i-MonitorCog" viewBox="0 0 24 24"><path d="M12 17v4"/><path d="m14.305 7.53.923-.382"/><path d="m15.228 4.852-.923-.383"/><path d="m16.852 3.228-.383-.924"/><path d="m16.852 8.772-.383.923"/><path d="m19.148 3.228.383-.924"/><path d="m19.53 9.696-.382-.924"/><path d="m20.772 4.852.924-.383"/><path d="m20.772 7.148.924.383"/><path d="M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M8 21h8"/><circle cx="18" cy="6" r="3"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 1 1 11 3a7 7 0 0 0 9.9 10Z"/></symbol>
+</svg><header><div class="wrap bar">
+<a class="logo" href="#home" aria-label="Milad Rostamian home"><img alt="" src="assets/images/mr.svg" width="46" height="32"><span>Milad Rostamian</span></a>
+<nav aria-label="Main" id="nav"><a href="#home">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="tools"><label class="mode" title="Color theme"><svg class="icon" aria-hidden="true"><use href="#i-Moon"/></svg><svg class="icon" aria-hidden="true"><use href="#i-Sun"/></svg><select id="theme" aria-label="Color theme"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><a href="assets/cv/Milad_Rostamian_Research_CV.pdf" class="cv btn" download><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg><span><span class="download-text">Download </span>CV</span></a><button class="toggle" type="button" aria-expanded="false" aria-label="Menu" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-Menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+</div></header>
+<main id="main">
+<section id="home">
+<div class="waves" aria-hidden="true"></div>
+<div class="wrap hero">
+<div class="intro">
+<a class="seeking" href="#contact"><span></span>Open to postdoctoral opportunities <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+<h1>Milad Rostamian</h1>
+<p class="role">Ph.D. Candidate in Artificial Intelligence</p>
+<p class="lead">My research spans medical image analysis, multimodal learning, and computer vision. I study how to segment brain tumors when some MRI sequences are missing.</p>
+<div class="affil"><svg class="icon" aria-hidden="true"><use href="#i-Landmark"/></svg><span>Iran University of Science and Technology</span></div>
+<div class="affil"><svg class="icon" aria-hidden="true"><use href="#i-Building2"/></svg><span>Former research intern at <a class="eth" href="https://vision.ee.ethz.ch/" target="_blank" rel="noopener noreferrer">ETH Zürich · Computer Vision Lab <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></span></div>
+<div class="quick"><a class="btn primary" href="#publications">View publications <svg class="icon" aria-hidden="true"><use href="#i-ArrowDown"/></svg></a><span class="divider"></span><div class="socials"><a href="https://scholar.google.com/citations?hl=en&amp;user=i6WfrQ4AAAAJ" class="social" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><span class="brandicon" aria-hidden="true">&#xf6fd;</span></a><a href="https://github.com/milad67" class="social" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><span class="brandicon" aria-hidden="true">&#xf3ed;</span></a><a href="https://www.linkedin.com/in/milad-rostamian-659366148/" class="social" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><span class="brandicon" aria-hidden="true">&#xf472;</span></a><a href="https://orcid.org/0000-0002-2196-8948" class="social" target="_blank" rel="noopener noreferrer" aria-label="ORCID" title="ORCID"><svg aria-hidden="true" viewBox="0 0 24 24" class="ident"><circle r="12" cx="12" cy="12" fill="currentColor"/><path stroke="white" fill="none" stroke-width="1.7" d="M6.7 8v10m4-10h3a4.8 4.8 0 010 9.6h-3z"/><circle fill="white" cx="6.7" cy="5.6" r="1.1"/></svg></a><a href="mailto:milad_rostamian@comp.iust.ac.ir" class="social" aria-label="Email" title="Email"><svg class="icon" aria-hidden="true"><use href="#i-Mail"/></svg></a></div></div>
+</div>
+<div class="visual"><div class="portrait"><img fetchpriority="high" src="assets/images/milad-21.png" width="1254" height="1254" alt="Milad Rostamian"></div></div>
+</div></section>
+<section id="research" class="block wrap">
+<div class="interests"><h2>Research interests</h2><ul><li><svg class="icon" aria-hidden="true"><use href="#i-BrainCircuit"/></svg><span>Medical Image Analysis</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-Layers3"/></svg><span>Multimodal Learning</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-ScanLine"/></svg><span>Computer Vision</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-Cpu"/></svg><span>Efficient Deep Learning</span></li></ul></div>
+<div id="highlights" class="section-head"><h2>Research highlights</h2><a href="#publications" class="more">All publications <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a></div>
+<div class="cards"><article class="highlight"><a class="work-link" href="tg-bwsa.html"><div class="art tg-bwsa"><img src="assets/images/sharing.svg" alt="Four MRI encoders exchange features via a shared adapter and trainable gates."><i class="scan" aria-hidden="true"></i></div><div class="hbody">
+ <h3>Feature Sharing Across MRI Encoders</h3><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>
+ <div class="byline"><b>TG-BWSA</b><span>IEEE Access</span></div></div></a>
+ <button class="art-zoom" data-figure="assets/images/sharing.svg" data-caption="Four MRI encoders exchange features via a shared adapter and trainable gates." aria-label="Enlarge TG-BWSA illustration"><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></article><article class="highlight"><a class="work-link" href="pmtm.html"><div class="art pmtm"><img src="assets/images/stages.svg" alt="A tumor-state memory guides feature fusion across four encoder stages."></div><div class="hbody">
+ <h3>Segmentation with Missing MRI Sequences</h3><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>
+ <div class="byline"><b>PMTM</b><span>Under review</span></div></div></a>
+ <button class="art-zoom" data-figure="assets/images/stages.svg" data-caption="A tumor-state memory guides feature fusion across four encoder stages." aria-label="Enlarge PMTM illustration"><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></article><article class="highlight"><a class="work-link" href="beyond-average-dice.html"><div class="art beyond-average-dice"><img src="assets/images/penalties.svg" alt="Change in the enhancing-tumor Dice penalty for removing T1ce. Each column represents one of 25 comparisons, and each row one of seven remaining sequence sets. Blue means lower, gray unchanged, and orange higher."></div><div class="hbody">
+ <h3>Measuring MRI Sequence Dependence</h3><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>
+ <div class="byline"><b>Beyond Average Dice</b><span>Preprint</span></div></div></a>
+ <button class="art-zoom" data-figure="assets/images/penalties.svg" data-caption="Change in the enhancing-tumor Dice penalty for removing T1ce. Each column represents one of 25 comparisons, and each row one of seven remaining sequence sets. Blue means lower, gray unchanged, and orange higher." aria-label="Enlarge Beyond Average Dice illustration"><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></article></div>
+<div class="focus-row"><div class="statement"><h2>Research statement</h2>
+<p>I study how segmentation models use information from different MRI sequences. My work asks which features encoders should share, what a model should retain across scales, and how to measure its dependence on a missing sequence.</p>
+<p>I compare models on the same input combinations and examine how the results vary across tumor regions. I also work on retinal lesion detection and human action recognition.</p></div>
+<aside class="stats"><a class="more" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=i6WfrQ4AAAAJ&amp;hl=en">Google Scholar <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a><dl><div><dt>Citations</dt><dd>20</dd></div><div><dt>h-index</dt><dd>2</dd></div><div><dt>i10-index</dt><dd>1</dd></div></dl><small>All-time metrics as of <time datetime="2026-12-28">28 December 2026</time></small></aside></div>
+<div class="news" id="news"><h2>News</h2><ul><li><time datetime="2026-12">Dec 2026</time><a href="#paper-tg-bwsa">Our study on shared MRI adapters appeared in <em>IEEE Access</em>.<svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></li><li><time datetime="2026-12-22">22 Dec 2026</time><a href="#paper-beyond-average-dice">We released <em>Beyond Average Dice</em> with the review data and analysis code.<svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></li><li><time datetime="2026-10-19">19 Oct 2026</time><a href="#paper-pmtm">The PMTM preprint and implementation are available on arXiv and GitHub.<svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></li></ul></div></section>
+<section id="publications" class="block tint"><div class="wrap">
+<div class="section-head"><h2>Publications</h2><a href="https://scholar.google.com/citations?hl=en&amp;user=i6WfrQ4AAAAJ" class="more" target="_blank" rel="noopener noreferrer" >Citations on Google Scholar <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div>
+<div class="filters">
+<div class="segments" role="group" aria-label="Publication type">
+<button data-filter="all" aria-pressed="true">All</button><button data-filter="journal" aria-pressed="false">Journals</button>
+<button data-filter="preprint" aria-pressed="false">Preprints</button><button data-filter="conference" aria-pressed="false">Conferences</button></div>
+<div class="refine"><label class="search"><svg class="icon" aria-hidden="true"><use href="#i-Search"/></svg><input type="search" id="query" placeholder="Search title or method" aria-label="Search publications by title or method" autocomplete="off"></label>
+<label class="sel"><select id="year" aria-label="Publication year"><option value="">All years</option><option>2026</option><option>2024</option><option>2016</option><option value="other">Undated</option></select><svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"/></svg></label></div>
+</div>
+<div id="result" class="sr" role="status" aria-live="polite"></div>
+<div id="paper-list"><section class="collection journal-list"><h3>Journal articles <span>4</span></h3><article class="paper" id="paper-tg-bwsa" data-type="journal" data-year="2026">
+ <div class="figures"><button type="button" class="thumb tg-bwsa" data-figure="assets/images/tg-bwsa.png" data-caption="The shared-adapter architecture with four MRI encoders and a common decoder." aria-label="Enlarge figure 1 for Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters"><img loading="lazy" src="assets/images/tg-bwsa.png" alt="The shared-adapter architecture with four MRI encoders and a common decoder."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button><button type="button" class="thumb segmentation" data-figure="assets/images/segmentation.png" data-caption="Segmentation examples on BraTS 2023 local validation cases. The last row shows the reference masks." aria-label="Enlarge figure 2 for Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters"><img loading="lazy" src="assets/images/segmentation.png" alt="Segmentation examples on BraTS 2023 local validation cases. The last row shows the reference masks."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></div>
+ <div class="paper-content">
+ <div class="meta"><span class="status journal"><svg class="icon" aria-hidden="true"><use href="#i-Check"/></svg> Published</span><b>IEEE Access</b><span>14, 200608–200622 · 2026</span></div>
+ <h4><a href="https://doi.org/10.1109/ACCESS.2026.3765864" class="" target="_blank" rel="noopener noreferrer" >Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters</a></h4>
+ <p class="authors"><strong>M. Rostamian</strong>, M. Mohammadi, E. Konukoglu, and M. Soryani</p>
+ <p class="finding">Across four backbones, TG-BWSA increased mean Dice by <strong>2.8–7.7 percentage points</strong> over the corresponding unmodified models on the BraTS 2023 online validation set.</p>
+ <div class="resources"><a href="tg-bwsa.html" class="resource study-link"><svg class="icon" aria-hidden="true"><use href="#i-BookOpen"/></svg> Overview</a><a href="https://doi.org/10.1109/ACCESS.2026.3765864" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>Paper</a><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11856865" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-FileText"/></svg>PDF</a><a href="https://github.com/milad67/TG-BWSA" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-CodeXml"/></svg>Code</a><a href="https://arxiv.org/abs/2610.18571" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>Preprint</a>
+ <a href="https://scholar.google.com/scholar?q=%22Multimodal%20Brain%20Tumor%20Segmentation%20With%20Lightweight%20Stage-Wise%20Shared%20Adapters%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-tg-bwsa" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
+ <button class="resource read" aria-expanded="false" aria-controls="summary-tg-bwsa" type="button">Abstract <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"/></svg></button>
+ </div>
+ <p class="abstract" id="summary-tg-bwsa" hidden>Different MRI modalities reveal different parts of a brain tumor. Segmentation models combine information from these modalities to outline tumor regions. Many models use a separate encoder for each modality. However, exchanging features among these encoders at several stages can increase model complexity. We introduce the Block-Wise Shared Adapter (BWSA), which combines compressed features from the modality encoders in a shared path and returns adapted features to each stream. In its fixed-blending form, BWSA adds the adapted features to the original features. Its trainable-gated variant (TG-BWSA) instead learns separate weights for the original and adapted features at each modality and encoder stage. We evaluate both variants on BraTS 2020 and BraTS 2023 with four segmentation backbones. On the official BraTS 2023 online validation set, BWSA increases average Dice by 1.3–7.6 percentage points relative to the corresponding unmodified backbones. TG-BWSA increases it by 2.8–7.7 points. Both variants add approximately 0.85–3.73% parameters and reduce average HD95 relative to the unmodified backbones. We also tested the RFNet models on BraTS 2023 after training them only on BraTS 2020. Both adapter variants had higher mean Dice than RFNet without an adapter.</p>
+ <template id="bib-tg-bwsa">@article{rostamian2026sharedadapters,
   title = {Multimodal Brain Tumor Segmentation With Lightweight Stage-Wise Shared Adapters},
   author = {Rostamian, Milad and Mohammadi, Mohammadreza and Konukoglu, Ender and Soryani, Mohsen},
   journal = {IEEE Access},
@@ -253,54 +151,21 @@
   pages = {200608--200622},
   doi = {10.1109/ACCESS.2026.3765864},
   url = {https://doi.org/10.1109/ACCESS.2026.3765864}
-}</code></pre><a href="assets/citations/tg-bwsa.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details>
-            </div>
-          </div>
-        </article>
-        <article class="publication-card" id="paper-beyond-average-dice" aria-labelledby="title-beyond-average-dice">
-          <a class="publication-image" href="assets/img/beyond-average-dice.png" target="_blank" rel="noopener noreferrer" aria-label="View the evidence map for 66 reports"><img src="assets/img/beyond-average-dice.png" alt="Evidence map of 66 reports by research focus and available comparisons" loading="lazy" decoding="async" width="860" height="860"></a>
-          <div class="publication-body">
-            <div class="publication-meta"><span class="paper-badge preprint">Preprint</span><span>Research Square · 2026</span></div>
-            <h3 id="title-beyond-average-dice">Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation</h3>
-            <p class="paper-authors"><strong>M. Rostamian</strong> and M. Shekari</p>
-            <p class="paper-description">Does a higher Dice score with an MRI sequence missing mean the model depends less on that sequence? We reconstructed 112 Dice profiles from 45 reports to examine this question.</p>
-            <div class="paper-actions">
-              <a href="https://doi.org/10.21203/rs.3.rs-12203678/v1" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>Preprint</a>
-              <a href="https://doi.org/10.5281/zenodo.25505441" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-database" aria-hidden="true"></i>Data</a>
-              <a href="https://github.com/milad67/Beyond-Average-Dice" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Code</a>
-              <details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-beyond-average-dice"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-beyond-average-dice">@misc{rostamian2026beyond,
-  title = {Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation},
-  author = {Rostamian, Milad and Shekari, Motahare},
-  year = {2026},
-  howpublished = {Research Square preprint},
-  doi = {10.21203/rs.3.rs-12203678/v1},
-  url = {https://doi.org/10.21203/rs.3.rs-12203678/v1}
-}</code></pre><a href="assets/citations/beyond-average-dice.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details>
-            </div>
-          </div>
-        </article>
-        <article class="publication-card" id="paper-pmtm" aria-labelledby="title-pmtm">
-          <a class="publication-image" href="assets/img/pmtm-figure1.png" target="_blank" rel="noopener noreferrer" aria-label="Open Figure 1: PMTM architecture at full size" title="View Figure 1 at full size"><img src="assets/img/pmtm-figure1.png" alt="Figure 1. PMTM architecture with four modality encoders, progressive tumor-state memory, fusion modules, and a shared decoder" loading="lazy" decoding="async" width="1152" height="676"></a>
-          <div class="publication-body"><div class="publication-meta"><span class="paper-badge preprint">Preprint</span><span>Under review · arXiv · 2026</span></div>
-            <h3 id="title-pmtm">Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation</h3><p class="paper-authors"><strong>M. Rostamian</strong>, M. Mohammadi, and M. Soryani</p>
-            <p class="paper-description">A progressive tumor state carries evidence across encoder stages to guide segmentation from incomplete sets of MRI modalities.</p>
-            <div class="paper-actions"><a href="https://arxiv.org/abs/2610.26457" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>arXiv</a><a href="https://arxiv.org/pdf/2610.26457" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a><a href="https://github.com/milad67/PMTM" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Code</a><details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-pmtm"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-pmtm">@misc{rostamian2026pmtm,
-  title = {Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation},
-  author = {Rostamian, Milad and Mohammadi, Mohammadreza and Soryani, Mohsen},
-  year = {2026},
-  eprint = {2610.26457},
-  archivePrefix = {arXiv},
-  primaryClass = {eess.IV},
-  url = {https://arxiv.org/abs/2610.26457}
-}</code></pre><a href="assets/citations/pmtm.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details></div>
-          </div>
-        </article>
-        <article class="publication-card" id="paper-color-morphology" aria-labelledby="title-color-morphology">
-          <a class="publication-image" href="https://ieeexplore.ieee.org/document/11474837/" target="_blank" rel="noopener noreferrer" aria-label="View Designing an Adaptive Color Morphology Operator for Exudates and Microaneurysms Detection in Color Fundus Images"><img src="assets/img/placeholder1.png" alt="Adaptive color morphology for retinal lesion detection" loading="lazy" decoding="async" width="440" height="300"></a>
-          <div class="publication-body"><div class="publication-meta"><span class="paper-badge published">Journal article</span><span>IEEE Access · 2026</span></div>
-            <h3 id="title-color-morphology">Designing an Adaptive Color Morphology Operator for Exudates and Microaneurysms Detection in Color Fundus Images</h3><p class="paper-authors"><strong>M. Rostamian</strong> and M. Shekari</p>
-            
-            <div class="paper-actions"><a href="https://doi.org/10.1109/ACCESS.2026.3680927" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>Paper</a><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11474837" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a><a href="https://github.com/milad67/Adaptive-Color-Morphology-DR" class="paper-link" target="_blank" rel="noopener noreferrer" title="Project repository"><i class="bi bi-github" aria-hidden="true"></i>Project</a><details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-color-morphology"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-color-morphology">@article{rostamian2026adaptivecolor,
+}</template></div></article>
+<article class="paper" id="paper-color-morphology" data-type="journal" data-year="2026">
+ <div class="figures"><button type="button" class="thumb retina" data-figure="assets/images/retina.png" data-caption="Adaptive color morphology for retinal lesion detection." aria-label="Enlarge figure 1 for Designing an Adaptive Color Morphology Operator for Exudates and Microaneurysms Detection in Color Fundus Images"><img loading="lazy" src="assets/images/retina.png" alt="Adaptive color morphology for retinal lesion detection."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></div>
+ <div class="paper-content">
+ <div class="meta"><span class="status journal"><svg class="icon" aria-hidden="true"><use href="#i-Check"/></svg> Published</span><b>IEEE Access</b><span>14, 54937–54953 · 2026</span></div>
+ <h4><a href="https://doi.org/10.1109/ACCESS.2026.3680927" class="" target="_blank" rel="noopener noreferrer" >Designing an Adaptive Color Morphology Operator for Exudates and Microaneurysms Detection in Color Fundus Images</a></h4>
+ <p class="authors"><strong>M. Rostamian</strong> and M. Shekari</p>
+ <p class="finding">We developed an adaptive color morphology operator to detect exudates and microaneurysms in retinal fundus photographs.</p>
+ <div class="resources"><a href="https://doi.org/10.1109/ACCESS.2026.3680927" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>Paper</a><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11474837" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-FileText"/></svg>PDF</a><a href="https://github.com/milad67/Adaptive-Color-Morphology-DR" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-CodeXml"/></svg>Code</a>
+ <a href="https://scholar.google.com/scholar?q=%22Designing%20an%20Adaptive%20Color%20Morphology%20Operator%20for%20Exudates%20and%20Microaneurysms%20Detection%20in%20Color%20Fundus%20Images%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find Designing an Adaptive Color Morphology Operator for Exudates and Microaneurysms Detection in Color Fundus Images on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-color-morphology" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
+
+ </div>
+
+ <template id="bib-color-morphology">@article{rostamian2026adaptivecolor,
   title = {Designing an Adaptive Color Morphology Operator for Exudates and Microaneurysms Detection in Color Fundus Images},
   author = {Rostamian, Milad and Shekari, Motahare},
   journal = {IEEE Access},
@@ -309,15 +174,21 @@
   pages = {54937--54953},
   doi = {10.1109/ACCESS.2026.3680927},
   url = {https://doi.org/10.1109/ACCESS.2026.3680927}
-}</code></pre><a href="assets/citations/color-morphology.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details></div>
-          </div>
-        </article>
-        <article class="publication-card" id="paper-fsw" aria-labelledby="title-fsw">
-          <a class="publication-image" href="https://doi.org/10.1038/s41598-026-44782-0" target="_blank" rel="noopener noreferrer" aria-label="View A CNN–Bi-LSTM Pipeline and Open FSW Dataset for Freestyle Wrestling Action Recognition"><img src="assets/img/placeholder3.png" alt="Freestyle wrestling action recognition pipeline" loading="lazy" decoding="async" width="440" height="300"></a>
-          <div class="publication-body"><div class="publication-meta"><span class="paper-badge published">Journal article</span><span>Scientific Reports · 2026</span></div>
-            <h3 id="title-fsw">A CNN–Bi-LSTM Pipeline and Open FSW Dataset for Freestyle Wrestling Action Recognition</h3><p class="paper-authors"><strong>M. Rostamian</strong>, A. Mottaghi, and M. Soryani</p>
-            
-            <div class="paper-actions"><a href="https://doi.org/10.1038/s41598-026-44782-0" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>Paper</a><a href="https://www.nature.com/articles/s41598-026-44782-0.pdf" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a><a href="https://github.com/milad67/Freestyle-Wrestling-Dataset" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Code &amp; dataset</a><details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-fsw"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-fsw">@article{rostamian2026wrestling,
+}</template></div></article>
+<article class="paper" id="paper-fsw" data-type="journal" data-year="2026">
+ <div class="figures"><button type="button" class="thumb fsw" data-figure="assets/images/fsw.png" data-caption="Video processing and action recognition with the Open FSW dataset." aria-label="Enlarge figure 1 for A CNN–Bi-LSTM Pipeline and Open FSW Dataset for Freestyle Wrestling Action Recognition"><img loading="lazy" src="assets/images/fsw.png" alt="Video processing and action recognition with the Open FSW dataset."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></div>
+ <div class="paper-content">
+ <div class="meta"><span class="status journal"><svg class="icon" aria-hidden="true"><use href="#i-Check"/></svg> Published</span><b>Scientific Reports</b><span>16, 14632 · 2026</span></div>
+ <h4><a href="https://doi.org/10.1038/s41598-026-44782-0" class="" target="_blank" rel="noopener noreferrer" >A CNN–Bi-LSTM Pipeline and Open FSW Dataset for Freestyle Wrestling Action Recognition</a></h4>
+ <p class="authors"><strong>M. Rostamian</strong>, A. Mottaghi, and M. Soryani</p>
+ <p class="finding">We released <strong>210 wrestling clips</strong> and achieved 82.9% top-1 accuracy in a group-aware six-fold evaluation.</p>
+ <div class="resources"><a href="https://doi.org/10.1038/s41598-026-44782-0" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>Paper</a><a href="https://www.nature.com/articles/s41598-026-44782-0.pdf" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-FileText"/></svg>PDF</a><a href="https://github.com/milad67/Freestyle-Wrestling-Dataset" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-CodeXml"/></svg>Code &amp; dataset</a>
+ <a href="https://scholar.google.com/scholar?q=%22A%20CNN%E2%80%93Bi-LSTM%20Pipeline%20and%20Open%20FSW%20Dataset%20for%20Freestyle%20Wrestling%20Action%20Recognition%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find A CNN–Bi-LSTM Pipeline and Open FSW Dataset for Freestyle Wrestling Action Recognition on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-fsw" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
+
+ </div>
+
+ <template id="bib-fsw">@article{rostamian2026wrestling,
   title = {A {CNN--Bi-LSTM} pipeline and open {FSW} dataset for freestyle wrestling action recognition},
   author = {Rostamian, Milad and Mottaghi, Ali and Soryani, Mohsen},
   journal = {Scientific Reports},
@@ -326,16 +197,21 @@
   pages = {14632},
   doi = {10.1038/s41598-026-44782-0},
   url = {https://doi.org/10.1038/s41598-026-44782-0}
-}</code></pre><a href="assets/citations/fsw.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details></div>
-          </div>
-        </article>
-        <h3 class="publication-year">2024</h3>
-        <article class="publication-card" id="paper-fcm" aria-labelledby="title-fcm">
-          <a class="publication-image" href="https://doi.org/10.1007/s11042-023-17233-5" target="_blank" rel="noopener noreferrer" aria-label="View Brain Tumor Segmentation from MRI Using FCM Clustering, Morphological Reconstruction, and Active Contour"><img src="assets/img/placeholder2.png" alt="Brain tumor segmentation using clustering and active contours" loading="lazy" decoding="async" width="440" height="300"></a>
-          <div class="publication-body"><div class="publication-meta"><span class="paper-badge published">Journal article</span><span>Multimedia Tools and Applications · 2024</span></div>
-            <h3 id="title-fcm">Brain Tumor Segmentation from MRI Using FCM Clustering, Morphological Reconstruction, and Active Contour</h3><p class="paper-authors">M. Shekari and <strong>M. Rostamian</strong></p>
-            
-            <div class="paper-actions"><a href="https://doi.org/10.1007/s11042-023-17233-5" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>Paper</a><a href="https://link.springer.com/content/pdf/10.1007/s11042-023-17233-5.pdf" class="paper-link" target="_blank" rel="noopener noreferrer" title="Publisher PDF; institutional or subscription access may be required"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a><details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-fcm"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-fcm">@article{shekari2024braintumor,
+}</template></div></article>
+<article class="paper" id="paper-fcm" data-type="journal" data-year="2024">
+ <div class="figures"><button type="button" class="thumb fcm" data-figure="assets/images/fcm.png" data-caption="From MRI to a tumor mask using clustering, morphological reconstruction, and active contours." aria-label="Enlarge figure 1 for Brain Tumor Segmentation from MRI Using FCM Clustering, Morphological Reconstruction, and Active Contour"><img loading="lazy" src="assets/images/fcm.png" alt="From MRI to a tumor mask using clustering, morphological reconstruction, and active contours."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></div>
+ <div class="paper-content">
+ <div class="meta"><span class="status journal"><svg class="icon" aria-hidden="true"><use href="#i-Check"/></svg> Published</span><b>Multimedia Tools and Applications</b><span>83, 42973–42998 · 2024</span></div>
+ <h4><a href="https://doi.org/10.1007/s11042-023-17233-5" class="" target="_blank" rel="noopener noreferrer" >Brain Tumor Segmentation from MRI Using FCM Clustering, Morphological Reconstruction, and Active Contour</a></h4>
+ <p class="authors">M. Shekari and <strong>M. Rostamian</strong></p>
+ <p class="finding">We combined fuzzy c-means clustering, morphological reconstruction, and an active contour to segment brain tumors in MR images.</p>
+ <div class="resources"><a href="https://doi.org/10.1007/s11042-023-17233-5" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>Paper</a><a href="https://link.springer.com/content/pdf/10.1007/s11042-023-17233-5.pdf" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-FileText"/></svg>PDF</a>
+ <a href="https://scholar.google.com/scholar?q=%22Brain%20Tumor%20Segmentation%20from%20MRI%20Using%20FCM%20Clustering%2C%20Morphological%20Reconstruction%2C%20and%20Active%20Contour%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find Brain Tumor Segmentation from MRI Using FCM Clustering, Morphological Reconstruction, and Active Contour on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-fcm" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
+
+ </div>
+
+ <template id="bib-fcm">@article{shekari2024braintumor,
   title = {Brain tumor segmentation from {MRI} using {FCM} clustering, morphological reconstruction, and active contour},
   author = {Shekari, Motahare and Rostamian, Milad},
   journal = {Multimedia Tools and Applications},
@@ -344,326 +220,116 @@
   pages = {42973--42998},
   doi = {10.1007/s11042-023-17233-5},
   url = {https://doi.org/10.1007/s11042-023-17233-5}
-}</code></pre><a href="assets/citations/fcm.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details></div>
-          </div>
-        </article>
-        <h3 class="publication-year">Conference work</h3>
-        <article class="publication-card" id="paper-portable-screening"><div class="publication-image"><img src="assets/img/placeholder4.png" alt="Portable diabetic retinopathy screening" loading="lazy" decoding="async" width="440" height="300"></div><div class="publication-body"><div class="publication-meta"><span class="paper-badge conference">Conference presentation</span></div><h3>Use Portable Devices for Imaging and Automatic Detection of Diabetic Retinopathy</h3><p class="paper-authors"><strong>M. Rostamian</strong>, H. Pourreza, and M. Hosseini</p><p class="paper-description">6th Annual Conference of Ophthalmology and Vision Sciences Research, Tehran.</p><div class="paper-actions"><a href="https://www.researchgate.net/publication/360306704" class="paper-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>Poster / full text</a><details class="paper-citation"><summary><i class="bi bi-quote" aria-hidden="true"></i>Cite</summary><div class="citation-panel"><div class="citation-toolbar"><span>BibTeX</span><button type="button" class="copy-citation" data-copy-citation="citation-portable-screening"><i class="bi bi-copy" aria-hidden="true"></i>Copy BibTeX</button></div><pre><code id="citation-portable-screening">@misc{rostamianportablescreening,
+}</template></div></article>
+</section>
+<section class="collection preprint-list"><h3>Under review &amp; preprints <span>2</span></h3><article class="paper" id="paper-pmtm" data-type="preprint" data-year="2026">
+ <div class="figures"><button type="button" class="thumb pmtm" data-figure="assets/images/pmtm.png" data-caption="PMTM updates a tumor-state memory across four encoder stages." aria-label="Enlarge figure 1 for Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation"><img loading="lazy" src="assets/images/pmtm.png" alt="PMTM updates a tumor-state memory across four encoder stages."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></div>
+ <div class="paper-content">
+ <div class="meta"><span class="status review">Under review</span><b>arXiv</b><span>2610.26457 · 2026</span></div>
+ <h4><a href="https://arxiv.org/abs/2610.26457" class="" target="_blank" rel="noopener noreferrer" >Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation</a></h4>
+ <p class="authors"><strong>M. Rostamian</strong>, M. Mohammadi, and M. Soryani</p>
+ <p class="finding">On BraTS 2023 GLI, PMTM achieved a <strong>mean Dice of 80.47%</strong> across three tumor regions and all 15 nonempty combinations of the four MRI sequences.</p>
+ <div class="resources"><a href="pmtm.html" class="resource study-link"><svg class="icon" aria-hidden="true"><use href="#i-BookOpen"/></svg> Overview</a><a href="https://arxiv.org/abs/2610.26457" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>arXiv</a><a href="https://arxiv.org/pdf/2610.26457" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-FileText"/></svg>PDF</a><a href="https://github.com/milad67/PMTM" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-CodeXml"/></svg>Code</a>
+ <a href="https://scholar.google.com/scholar?q=%22Progressive%20multi-scale%20tumor-state%20memory%20for%20incomplete%20multimodal%20brain%20tumor%20segmentation%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-pmtm" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
+ <button class="resource read" aria-expanded="false" aria-controls="summary-pmtm" type="button">Abstract <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"/></svg></button>
+ </div>
+ <p class="abstract" id="summary-pmtm" hidden>Brain tumor segmentation uses complementary magnetic resonance imaging (MRI) sequences, but some sequences may be unavailable in practice. Their absence changes the information available for segmenting different tumor regions. Fusion methods can support different input subsets. However, fusion at several scales does not by itself specify how tumor evidence is retained and updated to guide fusion at later stages. We propose a progressive multi-scale tumor-state memory network (PMTM) for segmentation from any non-empty subset of T1ce, T1, FLAIR, and T2. PMTM maintains a compact state for the current subject across the encoder stages. At each stage, we use assignment maps to pool spatial features into ordered evidence vectors for each available modality. We average these vectors across the available modalities, and a learned gate combines this evidence with the previous state. The updated state guides residual fusion at that stage and is used in the state update at the next stage. A modality-token mixer also models interactions among the available modalities at each stage. We apply semantic supervision to the assignment maps at all four stages. We evaluate PMTM on BraTS2018, BraTS2020, and BraTS2023 GLI across all 15 non-empty modality subsets. Averaged over the three tumor regions and the 15 subsets, PMTM achieves Dice scores of 75.31%, 77.54%, and 80.47% on BraTS2018, BraTS2020, and BraTS2023 GLI, respectively. These scores are higher than those of RobustSeg, RFNet, and mmFormer on each dataset. Component ablations and internal state analysis are performed on BraTS2020.</p>
+ <template id="bib-pmtm">@misc{rostamian2026pmtm,
+  title = {Progressive multi-scale tumor-state memory for incomplete multimodal brain tumor segmentation},
+  author = {Rostamian, Milad and Mohammadi, Mohammadreza and Soryani, Mohsen},
+  year = {2026},
+  eprint = {2610.26457},
+  archivePrefix = {arXiv},
+  primaryClass = {eess.IV},
+  url = {https://arxiv.org/abs/2610.26457}
+}</template></div></article>
+<article class="paper" id="paper-beyond-average-dice" data-type="preprint" data-year="2026">
+ <div class="figures"><button type="button" class="thumb dependence" data-figure="assets/images/dependence.png" data-caption="Changes in the T1ce removal penalty for 25 comparisons with gains on all 15 input sets." aria-label="Enlarge figure 1 for Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation"><img loading="lazy" src="assets/images/dependence.png" alt="Changes in the T1ce removal penalty for 25 comparisons with gains on all 15 input sets."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button><button type="button" class="thumb comparisons" data-figure="assets/images/comparisons.png" data-caption="Mean gains in enhancing-tumor Dice and changes in dependence on T1ce." aria-label="Enlarge figure 2 for Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation"><img loading="lazy" src="assets/images/comparisons.png" alt="Mean gains in enhancing-tumor Dice and changes in dependence on T1ce."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button><button type="button" class="thumb evidence" data-figure="assets/images/evidence.png" data-caption="Evidence map of 66 reports grouped by research focus and available comparisons." aria-label="Enlarge figure 3 for Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation"><img loading="lazy" src="assets/images/evidence.png" alt="Evidence map of 66 reports grouped by research focus and available comparisons."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></div>
+ <div class="paper-content">
+ <div class="meta"><span class="status preprint">Preprint</span><b>Research Square</b><span>Version 1 · 2026</span></div>
+ <h4><a href="https://doi.org/10.21203/rs.3.rs-12203678/v1" class="" target="_blank" rel="noopener noreferrer" >Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation</a></h4>
+ <p class="authors"><strong>M. Rostamian</strong> and M. Shekari</p>
+ <p class="finding">In <strong>10 of 25 comparisons</strong> with gains across all 15 input sets, removing contrast-enhanced T1 reduced Dice more for the modified model than for the baseline. This held in 3 of 11 comparisons after excluding repeated baselines.</p>
+ <div class="resources"><a href="beyond-average-dice.html" class="resource study-link"><svg class="icon" aria-hidden="true"><use href="#i-BookOpen"/></svg> Overview</a><a href="https://doi.org/10.21203/rs.3.rs-12203678/v1" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>Preprint</a><a href="https://doi.org/10.5281/zenodo.25505441" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-Database"/></svg>Data</a><a href="https://github.com/milad67/Beyond-Average-Dice" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-CodeXml"/></svg>Code</a>
+ <a href="https://scholar.google.com/scholar?q=%22Beyond%20Average%20Dice%3A%20A%20Critical%20Review%20of%20Fusion%20Ablations%20and%20Sequence%20Dependence%20in%20Brain%20Tumor%20Segmentation%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-beyond-average-dice" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
+ <button class="resource read" aria-expanded="false" aria-controls="summary-beyond-average-dice" type="button">Abstract <svg class="icon" aria-hidden="true"><use href="#i-ChevronDown"/></svg></button>
+ </div>
+ <p class="abstract" id="summary-beyond-average-dice" hidden>A gain in brain tumor segmentation accuracy with a missing magnetic resonance imaging (MRI) sequence does not establish reduced dependence on that sequence. We compare baseline and modified models with and without the sequence. We distinguish the loss on removal from a complete examination from the mean contribution across seven sets of remaining sequences. We classified sequence interactions along four axes and reconstructed 112 Dice profiles from 45 of 66 core reports. None of 42 candidate tests of fusion operators documented all assessed matching conditions. Only one documented use of the same test cases. In 36 of 38 main profiles, the mean contribution of contrast-enhanced T1 to enhancing-tumor Dice exceeded the loss on removal from a complete examination. A supplementary search extended the paired analysis to 54 comparisons from 19 reports. Of 25 comparisons with gains on all 15 input sets, ten showed a larger penalty for withholding contrast-enhanced T1. All four increases above one point involved identical baseline profiles across reports (three) or within one report (one). Excluding repeated baselines left 11 comparisons with gains on every set. Three showed increases of 0.10 to 0.36 points. Our checklist specifies the four scores and evaluation conditions needed to assess changes in sequence dependence.</p>
+ <template id="bib-beyond-average-dice">@misc{rostamian2026beyond,
+  title = {Beyond Average Dice: A Critical Review of Fusion Ablations and Sequence Dependence in Brain Tumor Segmentation},
+  author = {Rostamian, Milad and Shekari, Motahare},
+  year = {2026},
+  howpublished = {Research Square preprint},
+  doi = {10.21203/rs.3.rs-12203678/v1},
+  url = {https://doi.org/10.21203/rs.3.rs-12203678/v1}
+}</template></div></article>
+</section>
+<section class="collection conference-list"><h3>Conference contributions <span>2</span></h3><article class="paper" id="paper-portable-screening" data-type="conference" data-year="2016">
+ <div class="figures"><button type="button" class="thumb portable" data-figure="assets/images/portable.png" data-caption="Portable imaging and automated screening for diabetic retinopathy." aria-label="Enlarge figure 1 for Use Portable Devices for Imaging and Automatic Detection of Diabetic Retinopathy"><img loading="lazy" src="assets/images/portable.png" alt="Portable imaging and automated screening for diabetic retinopathy."><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg></button></div>
+ <div class="paper-content">
+ <div class="meta"><span class="status conference">Conference</span><b>6th Annual Conference of Ophthalmology and Vision Sciences Research</b><span>Tehran · 2016</span></div>
+ <h4><a href="https://www.researchgate.net/publication/360306704" class="" target="_blank" rel="noopener noreferrer" >Use Portable Devices for Imaging and Automatic Detection of Diabetic Retinopathy</a></h4>
+ <p class="authors"><strong>M. Rostamian</strong>, H. Pourreza, and M. Hosseini</p>
+ <p class="finding">We presented a portable approach to acquiring retinal images and detecting signs of diabetic retinopathy.</p>
+ <div class="resources"><a href="https://www.researchgate.net/publication/360306704" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>Poster</a>
+ <a href="https://scholar.google.com/scholar?q=%22Use%20Portable%20Devices%20for%20Imaging%20and%20Automatic%20Detection%20of%20Diabetic%20Retinopathy%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find Use Portable Devices for Imaging and Automatic Detection of Diabetic Retinopathy on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-portable-screening" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
+
+ </div>
+
+ <template id="bib-portable-screening">@misc{rostamianportablescreening,
   title = {Use portable devices for imaging and automatic detection of diabetic retinopathy},
   author = {Rostamian, Milad and Pourreza, Hamidreza and Hosseini, Maryam},
+  year = {2016},
   howpublished = {Conference presentation, 6th Annual Conference of Ophthalmology and Vision Sciences Research, Tehran},
   url = {https://www.researchgate.net/publication/360306704}
-}</code></pre><a href="assets/citations/portable-screening.bib" download class="text-link">Download .bib</a><span class="citation-feedback" role="status" aria-live="polite"></span></div></details></div></div></article>
-      </div>
-    </section><!-- /Publications Section -->
+}</template></div></article>
+<article class="paper" id="paper-retinal-color" data-type="conference" data-year="">
+ <div class="figures"><div class="empty-thumb"><svg class="icon" aria-hidden="true"><use href="#i-Presentation"/></svg></div></div>
+ <div class="paper-content">
+ <div class="meta"><span class="status conference">Conference</span><b>6th National Conference on Applied Research in Electrical, Mechanical and Mechatronic Engineering</b><span>Tehran</span></div>
+ <h4><a href="https://civilica.com/doc/1129975" class="" target="_blank" rel="noopener noreferrer" >Presenting an Adaptive Color Morphology Method for Detecting Diabetic Retinopathy Lesions in Retinal Color Images</a></h4>
+ <p class="authors"><strong>M. Rostamian</strong>, H. Pourreza, and S. M. Hosseini</p>
+ <p class="finding">We presented an adaptive color morphology method for detecting retinal lesions. The paper is in Persian.</p>
+ <div class="resources"><a href="https://civilica.com/doc/1129975" class="resource" target="_blank" rel="noopener noreferrer" ><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg>Paper</a>
+ <a href="https://scholar.google.com/scholar?q=%22Presenting%20an%20Adaptive%20Color%20Morphology%20Method%20for%20Detecting%20Diabetic%20Retinopathy%20Lesions%20in%20Retinal%20Color%20Images%22" target="_blank" rel="noopener noreferrer" class="resource" aria-label="Find Presenting an Adaptive Color Morphology Method for Detecting Diabetic Retinopathy Lesions in Retinal Color Images on Google Scholar" title="Find this work on Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Scholar</a>
+ <button class="resource" data-cite="bib-retinal-color" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Quote"/></svg> Cite</button>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills section light-background">
-      <div class="container section-title"><p class="section-kicker">Research &amp; practice</p><h2>Skills</h2><p>Methods and tools I use in research and applied AI.</p></div>
-      <div class="container"><div class="skill-grid">
-        <article class="skill-group"><i class="bi bi-heart-pulse" aria-hidden="true"></i><h3>Medical image analysis</h3><p>Multimodal MRI, brain tumor segmentation, and retinal image analysis.</p><ul class="skill-tags"><li>3D segmentation</li><li>Multimodal learning</li><li>Self-supervised learning</li></ul></article>
-        <article class="skill-group"><i class="bi bi-code-slash" aria-hidden="true"></i><h3>Deep learning &amp; vision</h3><p>Research implementation, visual recognition, and model evaluation.</p><ul class="skill-tags"><li>Python</li><li>PyTorch</li><li>TensorFlow</li><li>OpenCV</li><li>MATLAB</li></ul></article>
-        <article class="skill-group"><i class="bi bi-chat-square-text" aria-hidden="true"></i><h3>Efficient AI &amp; LLM systems</h3><p>Efficient model adaptation and document intelligence.</p><ul class="skill-tags"><li>LoRA / PEFT</li><li>Shared adapters</li><li>Fine-tuning</li><li>Model distillation</li></ul></article>
-        <article class="skill-group"><i class="bi bi-diagram-3" aria-hidden="true"></i><h3>Research workflows</h3><p>Experiment design, ablation studies, and technical communication.</p><ul class="skill-tags"><li>Git</li><li>LaTeX</li><li>Evaluation pipelines</li><li>Reproducible experiments</li></ul></article>
-      </div></div>
-    </section><!-- /Skills Section -->
+ </div>
 
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>
-          A concise overview of my academic background, research experience, industry work,
-          teaching activities, and selected honors.
-        </p>
-      </div>
-
-      <div class="container">
-
-        <div class="row">
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-
-            <h3 class="resume-title">Summary</h3>
-            <div class="resume-item pb-0">
-              <h4>Milad Rostamian</h4>
-              <p>
-                <em>
-                  Ph.D. Candidate in Artificial Intelligence with research experience in medical image analysis,
-                  brain tumor segmentation, computer vision, multimodal learning, self-supervised learning,
-                  and applied AI/LLM systems.
-                </em>
-              </p>
-              <ul>
-                <li>Tehran, Iran</li>
-                <li>milad.chessmaster@gmail.com</li>
-                <li>milad.rostamian@comp.iust.ac.ir</li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Education</h3>
-
-            <div class="resume-item">
-              <h4>Ph.D. in Artificial Intelligence</h4>
-              <h5>Sep. 2020 - Present</h5>
-              <p><em>Iran University of Science and Technology (IUST), Tehran, Iran</em></p>
-              <ul>
-                <li>Thesis: Brain Tumor Image Segmentation Using a Combined CNN–Transformer Architecture and Self-Supervised Learning</li>
-                <li>Supervisor: Dr. Mohsen Soryani</li>
-                <li>GPA: 18.79 / 20.0</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>M.Sc. in Artificial Intelligence</h4>
-              <h5>Sep. 2014 - Sep. 2017</h5>
-              <p><em>Islamic Azad University, Mashhad Branch, Mashhad, Iran</em></p>
-              <ul>
-                <li>Thesis: Designing Adaptive Color Morphological Operators for the Detection of Diabetic Retinopathy Lesions</li>
-                <li>Supervisor: Prof. Hamidreza Pourreza</li>
-                <li>GPA: 16.07 / 20.0</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>B.Sc. in Computer Engineering</h4>
-              <h5>Sep. 2008 - Sep. 2013</h5>
-              <p><em>Quchan University of Advanced Technologies Engineering, Quchan, Iran</em></p>
-              <ul>
-                <li>Thesis: Active Learning Based on Locally Linear Reconstruction</li>
-                <li>Supervisor: Dr. Seyed Hossein Ghafarian</li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Honors &amp; Awards</h3>
-
-            <div class="resume-item">
-              <ul>
-                <li>Ranked 2nd among 6 Ph.D. students in computer engineering based on cumulative coursework GPA.</li>
-                <li>Ranked 15th out of 950+ applicants in the national Ph.D. entrance exam in computer engineering, Artificial Intelligence.</li>
-              </ul>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-
-            <h3 class="resume-title" id="research-experience">Research Experience</h3>
-
-            <div class="resume-item">
-              <h4>Ph.D. Research – Multimodal Medical Image Analysis</h4>
-              <h5>2026</h5>
-              <p><em>Iran University of Science and Technology, Tehran, Iran</em></p>
-              <ul>
-                <li>Developed <a href="#paper-pmtm"><strong>PMTM</strong></a>, a progressive tumor-state memory framework for brain tumor segmentation with incomplete MRI modalities.</li>
-                <li>Evaluated different modality combinations and conducted baseline comparisons and ablation studies.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Research Intern – Medical Image Segmentation</h4>
-              <h5>Sep. 2024 – Mar. 2025</h5>
-              <p><em>Computer Vision Lab, ETH Zürich, Switzerland</em></p>
-              <ul>
-                <li>Developed <a href="#paper-tg-bwsa"><strong>BWSA and TG-BWSA</strong></a> to share features across MRI encoders. The study appeared in <em>IEEE Access</em> in 2026.</li>
-                <li>Evaluated segmentation accuracy and parameter efficiency through comparative experiments and ablation studies.</li>
-                <li>Collaborated with Prof. Ender Konukoglu on multimodal brain tumor segmentation.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Research Collaborator – Applied AI in Medicine</h4>
-              <h5>2022 - 2024</h5>
-              <p><em>Iran Telecommunication Research Center (ITRC), Tehran, Iran</em></p>
-              <ul>
-                <li>Contributed to applied AI projects in medical imaging, bridging research and real-world integration.</li>
-                <li>Built training and validation pipelines with emphasis on data quality assurance, reproducibility, and robust evaluation.</li>
-                <li>Worked with multidisciplinary teams to prepare deliverables for technology transfer and downstream integration.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Research Assistant – Ophthalmology &amp; Computer Vision</h4>
-              <h5>Sep. 2014 - Sep. 2020</h5>
-              <p><em>Mashhad Islamic Azad University &amp; IUST, Iran</em></p>
-              <ul>
-                <li>Developed diabetic retinopathy lesion detection pipelines for retinal fundus images.</li>
-                <li>Focused on microaneurysms and exudates using adaptive color morphology and classical vision methods.</li>
-                <li>Developed and deployed Android-based computer vision applications in medical imaging and real-time inference settings.</li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Teaching &amp; Service</h3>
-
-            <div class="resume-item">
-              <h4>Teaching Assistant</h4>
-              <h5>Sep. 2020 - Sep. 2023</h5>
-              <p><em>Iran University of Science and Technology (IUST), Tehran, Iran</em></p>
-              <ul>
-                <li>Courses: Machine Vision, Basics of Machine Vision.</li>
-                <li>Supported teaching in image processing, feature extraction, segmentation, and evaluation.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Reviewer</h4>
-              <p><em>Professional Service</em></p>
-              <ul>
-                <li>Completed <a href="https://orcid.org/0000-0002-2196-8948" target="_blank" rel="noopener noreferrer">14 peer reviews recorded in ORCID</a> across four journals, including 11 for <em>Multimedia Tools and Applications</em>.</li>
-              </ul>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Resume Section -->
-
-
-
-    <!-- Projects Section -->
-    <section id="projects" class="services section">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Selected Projects</h2>
-        <p>Selected academic and applied projects in medical imaging, computer vision, and mobile AI systems.</p>
-      </div>
-
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon flex-shrink-0"><i class="bi bi-phone"></i></div>
-            <div>
-              <h4 class="title">Android-based Diabetic Retinopathy Lesion Detection</h4>
-              <p class="description">A mobile-oriented retinal image analysis pipeline for practical screening and lesion detection.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon flex-shrink-0"><i class="bi bi-eye"></i></div>
-            <div>
-              <h4 class="title">Android-based Drowsy Driver Detection System</h4>
-              <p class="description">A real-time mobile vision application for eye-status monitoring and fatigue warning alerts.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon flex-shrink-0"><i class="bi bi-car-front"></i></div>
-            <div>
-              <h4 class="title">Android-based License Plate Recognition System</h4>
-              <p class="description">A real-time license plate recognition system with image preprocessing, plate detection, and character recognition.</p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Projects Section -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section light-background">
-
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Please feel free to reach out for research collaboration, academic discussion, or applied AI projects.</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-7">
-
-            <div class="info-wrap">
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Location</h3>
-                  <p>Tehran, Iran</p>
-                </div>
-              </div>
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email</h3>
-                  <p><a href="mailto:milad.chessmaster@gmail.com">milad.chessmaster@gmail.com</a></p>
-                  <p><a href="mailto:milad.rostamian@comp.iust.ac.ir">milad.rostamian@comp.iust.ac.ir</a></p>
-                </div>
-              </div>
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                <i class="bi bi-github flex-shrink-0"></i>
-                <div>
-                  <h3>GitHub</h3>
-                  <p><a href="https://github.com/milad67" target="_blank" rel="noopener noreferrer">github.com/milad67</a></p>
-                </div>
-              </div>
-
-            </div>
-
-          </div>
-
-          <div class="col-lg-5">
-            <div class="info-wrap h-100">
-              <h3>Research Areas</h3>
-              <p>
-                Medical image analysis, brain tumor segmentation, computer vision, multimodal learning,
-                self-supervised learning, efficient model adaptation, and LLM-based document intelligence.
-              </p>
-              <p class="mb-0">
-                For academic collaboration or project-related inquiries, email is the preferred contact method.
-              </p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Contact Section -->
-
-  </main>
-
-  <footer id="footer" class="footer position-relative light-background">
-    <div class="container">
-      <div class="copyright text-center">
-        <p>© Copyright <strong class="px-1 sitename">Milad Rostamian</strong> All Rights Reserved</p>
-      </div>
-      <div class="credits">
-        Designed by <a href="https://bootstrapmade.com/" target="_blank" rel="noopener noreferrer">BootstrapMade</a>
-      </div>
-    </div>
-  </footer>
-
-  <a href="#hero" aria-label="Back to top" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
-    <i class="bi bi-arrow-up-short"></i>
-  </a>
-
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js?v=20261020"></script>
-
-</body>
-
-</html>
+ <template id="bib-retinal-color">@inproceedings{rostamianretinalcolor,
+  title = {Presenting an Adaptive Color Morphology Method for Detecting Diabetic Retinopathy Lesions in Retinal Color Images},
+  author = {Rostamian, M. and Pourreza, H. and Hosseini, S. M.},
+  booktitle = {6th National Conference on Applied Research in Electrical, Mechanical and Mechatronic Engineering},
+  address = {Tehran},
+  language = {Persian},
+  url = {https://civilica.com/doc/1129975}
+}</template></div></article>
+</section></div>
+<div id="empty" hidden>No publications match these filters. <button id="clear" class="more">Reset filters</button></div>
+</div></section>
+<section id="experience" class="block wrap"><div class="section-head"><h2>Experience &amp; education</h2><a href="assets/cv/Milad_Rostamian_Research_CV.pdf" class="more" download>Research CV <svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg></a></div>
+<div class="columns"><div class="timeline"><h3>Research &amp; industry</h3><article><small>Jul 2025 – present</small><h4>R&amp;D Engineer, AI and LLM Systems</h4><p>Faranegar · Tehran, Iran</p><p>I develop language models for financial document analysis and lead development of the Farakaar reporting platform.</p></article><article><small>Sep 2024 – Mar 2025</small><a class="institution uni-eth" href="https://vision.ee.ethz.ch/" target="_blank" rel="noopener noreferrer"><img src="assets/institutions/eth.svg" alt="ETH Zürich"></a><h4>Research Intern, Medical Image Segmentation</h4><p><a class="eth" href="https://vision.ee.ethz.ch/" target="_blank" rel="noopener noreferrer">Computer Vision Lab, ETH Zürich <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a> · Switzerland</p><p>Worked with Prof. Ender Konukoglu on feature sharing across MRI encoders.</p></article><article><small>2022 – 2024</small><h4>Research Collaborator, AI in Medicine</h4><p>Iran Telecommunication Research Center</p><p>Built training and validation pipelines for medical imaging projects.</p></article><article><small>2014 – 2020</small><h4>Research Assistant, Computer Vision</h4><p>Islamic Azad University, Mashhad Branch, and IUST</p><p>Developed methods for retinal lesion detection and mobile image analysis.</p></article></div><div><div class="timeline"><h3>Education</h3><article><small>Sep 2020 – present</small><span class="institution uni-iust"><img src="assets/institutions/iust.png" alt="Iran University of Science and Technology"></span><h4>Ph.D. candidate in Artificial Intelligence</h4><p>Iran University of Science and Technology</p><p>Brain tumor segmentation with CNN–Transformer models and self-supervised learning. Supervised by Dr. Mohsen Soryani. Expected completion in spring 2027.</p></article><article><small>Sep 2014 – Sep 2017</small><span class="institution uni-iau"><img src="assets/institutions/iau.png" alt="Islamic Azad University"></span><h4>M.Sc. in Artificial Intelligence</h4><p>Islamic Azad University, Mashhad Branch</p><p>Adaptive color morphology for diabetic retinopathy lesion detection. Supervised by Prof. Hamidreza Pourreza.</p></article><article><small>Sep 2008 – Sep 2013</small><span class="institution uni-quchan"><img src="assets/institutions/quchan.png" alt="Quchan University of Technology"></span><h4>B.Sc. in Computer Engineering</h4><p>Quchan University of Advanced Technologies Engineering</p><p>Software engineering with a thesis on active learning using locally linear reconstruction.</p></article></div>
+<div class="awards"><h4><svg class="icon" aria-hidden="true"><use href="#i-Award"/></svg> Academic honors</h4>Ranked second among six Ph.D. students by coursework GPA and 15th among more than 950 applicants in the national Ph.D. entrance examination.</div></div></div>
+<div class="expertise"><strong>Research tools</strong><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>OpenCV</span><span>MATLAB</span><span>Git</span><span>LaTeX</span></div>
+</section>
+<section id="projects" class="block tint"><div class="wrap"><h2>Selected industry projects</h2><div class="projects"><div class="project"><svg class="icon" aria-hidden="true"><use href="#i-Clipboard"/></svg><div><h3>Farakaar</h3><p>A workforce reporting platform that structures written reports and applies validation rules.</p></div></div><div class="project"><svg class="icon" aria-hidden="true"><use href="#i-FileText"/></svg><div><h3>Financial document analysis</h3><p>Domain-specific preprocessing and model evaluation for banking documents.</p></div></div><div class="project"><svg class="icon" aria-hidden="true"><use href="#i-Cpu"/></svg><div><h3>Language model adaptation</h3><p>Fine-tuning and distillation of open-source models using LoRA and QLoRA.</p></div></div><div class="project"><svg class="icon" aria-hidden="true"><use href="#i-Smartphone"/></svg><div><h3>Mobile computer vision</h3><p>Android prototypes for license plate recognition, driver alertness monitoring, and document scanning.</p></div></div></div></div></section>
+<section id="service" class="block wrap"><h2>Teaching &amp; academic service</h2><div class="columns">
+<div><h3><svg class="icon" aria-hidden="true"><use href="#i-GraduationCap"/></svg> Teaching</h3><p>Teaching assistant for Machine Vision and Basics of Machine Vision at IUST (2020–2023) and C Programming at Quchan University of Advanced Technologies Engineering (2012–2013).</p></div>
+<div><h3><svg class="icon" aria-hidden="true"><use href="#i-BookOpen"/></svg> Peer review</h3><p><a href="https://orcid.org/0000-0002-2196-8948" class="" target="_blank" rel="noopener noreferrer" >14 reviews recorded in ORCID</a> across four journals, including 11 for <em>Multimedia Tools and Applications</em> and one each for <em>Scientific Reports</em>, <em>Discover Applied Sciences</em>, and <em>Iranian Journal of Science and Technology, Transactions of Electrical Engineering</em>.</p></div>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<div class="connect"><div><h2>Contact</h2><p>I am open to postdoctoral opportunities in medical image analysis and multimodal learning. Please email me about positions or research collaborations.</p><span><svg class="icon" aria-hidden="true"><use href="#i-MapPin"/></svg> Tehran, Iran</span></div>
+<div class="email"><a href="mailto:milad_rostamian@comp.iust.ac.ir" class="" ><svg class="icon" aria-hidden="true"><use href="#i-Mail"/></svg>milad_rostamian@comp.iust.ac.ir</a><a href="mailto:milad.chessmaster@gmail.com" class="" ><svg class="icon" aria-hidden="true"><use href="#i-Mail"/></svg>milad.chessmaster@gmail.com</a><div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i6WfrQ4AAAAJ" class="" target="_blank" rel="noopener noreferrer" >Google Scholar</a><a href="https://github.com/milad67" class="" target="_blank" rel="noopener noreferrer" >GitHub</a><a href="https://www.linkedin.com/in/milad-rostamian-659366148/" class="" target="_blank" rel="noopener noreferrer" >LinkedIn</a><a href="https://orcid.org/0000-0002-2196-8948" class="" target="_blank" rel="noopener noreferrer" >ORCID</a><a href="https://www.researchgate.net/profile/Milad-Rostamian" class="" target="_blank" rel="noopener noreferrer" >ResearchGate</a></div></div></div>
+<div class="ending">© 2026 Milad Rostamian<a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#i-ArrowUp"/></svg></a></div>
+</div></footer>
+<dialog id="citation" aria-labelledby="cite-title">
+<div class="dialog-head"><h3 id="cite-title">BibTeX citation</h3><button data-close aria-label="Close dialog"><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+<pre><code></code></pre><div class="cite-actions"><button class="btn primary" id="copy"><svg class="icon" aria-hidden="true"><use href="#i-Copy"/></svg><span aria-live="polite">Copy BibTeX</span></button><a id="save-bib" class="more" download><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg> Download .bib</a></div>
+</dialog>
+<dialog id="preview" aria-labelledby="figure-title"><div class="dialog-head"><h3 id="figure-title">Research figure</h3><button data-close aria-label="Close dialog"><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+<div class="stage"><img alt=""></div><div class="caption"><p></p><button class="more" id="zoom">Zoom in</button></div></dialog>
+<a href="#home" class="to-top" hidden aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUp"/></svg></a></body></html>
