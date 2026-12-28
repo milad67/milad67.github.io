@@ -1,0 +1,52 @@
+name: Weekly Scholar metrics and Pages
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'milad67/milad67.github.io' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate refresh behavior
+        run: python3 -B .github/scripts/test_scholar.py
+      - name: Fetch and verify the three all-time metrics
+        continue-on-error: ${{ github.event_name == 'push' }}
+        run: python3 -B .github/scripts/scholar.py
+      - name: Stage only public site files
+        run: |
+          mkdir -p _site/assets
+          cp -R assets/{images,fonts,cv,institutions,citations} _site/assets/
+          cp app.js style.css robots.txt sitemap.xml index.html tg-bwsa.html pmtm.html beyond-average-dice.html _site/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
