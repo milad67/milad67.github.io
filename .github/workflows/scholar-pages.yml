@@ -32,6 +32,9 @@ jobs:
           mkdir -p _site/assets
           cp -R assets/{images,fonts,cv,institutions,citations} _site/assets/
           cp app.js style.css robots.txt sitemap.xml index.html tg-bwsa.html pmtm.html beyond-average-dice.html _site/
+          # Ensure browsers request the current script after changes to analytics.
+          version=$(sha256sum _site/app.js | cut -c1-12)
+          sed -i "s|src=\"app.js\"|src=\"app.js?v=$version\"|g" _site/*.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
