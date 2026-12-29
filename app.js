@@ -246,7 +246,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
     url.searchParams.set('p', eventName || path);
     if (eventName) url.searchParams.set('e','1');
     url.searchParams.set('r', eventName ? '' : source());
-    fetch(url, { method: 'GET', mode: 'no-cors', keepalive: true, credentials: 'omit',
+    fetch(url, { method: 'GET', mode: 'cors', keepalive: true, credentials: 'omit',
       cache: 'no-store', referrerPolicy: 'origin', redirect: 'error' }).catch(() => {});
   }
 
