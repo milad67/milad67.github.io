@@ -179,3 +179,100 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   if(el.getBoundingClientRect().top>innerHeight)observer.observe(el);
  });
 }
+
+// Private, aggregate portfolio statistics. The public endpoint accepts counts only.
+(() => {
+  const endpoint = 'https://milad67.goatcounter.com/count';
+  const pages = new Set(['/', '/pmtm.html', '/tg-bwsa.html', '/beyond-average-dice.html']);
+  const path = location.pathname === '/index.html' ? '/' : location.pathname;
+  if (location.origin !== 'https://milad67.github.io' || !pages.has(path) || window.self !== window.top) return;
+
+  const key = 'milad.analytics.disabled';
+  const blocked = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  let disabled = blocked;
+  try { disabled ||= localStorage.getItem(key) === '1'; } catch { disabled = true; }
+
+  const footer = document.querySelector('footer .ending');
+  if (footer) {
+    const box = document.createElement('details');
+    box.style.cssText = 'color:#c6d6ec;font-size:13px;margin:0 0 16px;line-height:1.6';
+    box.innerHTML = '<summary style="cursor:pointer;width:fit-content">Visitor privacy</summary>' +
+      '<p style="margin:10px 0;max-width:70ch">This site uses <a style="text-decoration:underline" href="https://www.goatcounter.com/help/privacy" rel="noreferrer">GoatCounter</a> to count page views and selected link clicks. Reports include approximate country, browser and referral source. GoatCounter processes IP addresses without storing them and uses no analytics cookies.</p>';
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.style.cssText = 'color:inherit;text-decoration:underline;font:inherit';
+    function label() {
+      toggle.textContent = blocked ? 'Analytics disabled by your browser' :
+        (disabled ? 'Enable analytics on this browser' : 'Disable analytics on this browser');
+    }
+    toggle.disabled = blocked;
+    toggle.addEventListener('click', () => {
+      if (blocked) return;
+      disabled = !disabled;
+      try {
+        if (disabled) localStorage.setItem(key, '1');
+        else localStorage.removeItem(key);
+      } catch {
+        disabled = true;
+        toggle.disabled = true;
+        toggle.textContent = 'Analytics disabled for this page';
+        return;
+      }
+      label();
+    });
+    label();
+    box.append(toggle);
+    footer.before(box);
+  }
+
+  // Group referral sources without transmitting paths, search terms or private hosts.
+  function source() {
+    if (!document.referrer) return '';
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin || !/^https?:$/.test(ref.protocol)) return '';
+      for (const host of ['scholar.google.com','google.com','linkedin.com','github.com',
+                          'orcid.org','researchgate.net','arxiv.org','bing.com','duckduckgo.com',
+                          'ieee.org','nature.com','springer.com','x.com','t.co']) {
+        if (ref.hostname === host || ref.hostname.endsWith('.' + host)) return 'https://' + host + '/';
+      }
+      return 'Other external';
+    } catch { return ''; }
+  }
+  function count(eventName) {
+    if (disabled) return;
+    try { if (localStorage.getItem(key) === '1') return; } catch { return; }
+    const url = new URL(endpoint);
+    url.searchParams.set('p', eventName || path);
+    if (eventName) url.searchParams.set('e','1');
+    url.searchParams.set('r', eventName ? '' : source());
+    fetch(url, { method: 'GET', mode: 'no-cors', keepalive: true, credentials: 'omit',
+      cache: 'no-store', referrerPolicy: 'origin', redirect: 'error' }).catch(() => {});
+  }
+
+  let viewed = false;
+  function view() {
+    if (viewed || document.visibilityState !== 'visible' || document.prerendering) return;
+    viewed = true;
+    count();
+  }
+  view();
+  document.addEventListener('visibilitychange', view);
+  document.addEventListener('prerenderingchange', view);
+  const links = new Map([
+    ['scholar.google.com','scholar-click'], ['www.linkedin.com','linkedin-click'],
+    ['github.com','github-click'], ['orcid.org','orcid-click'],
+    ['arxiv.org','arxiv-click'], ['doi.org','doi-click']
+  ]);
+  function follow(e) {
+    if (disabled || !e.isTrusted || (e.type === 'auxclick' && e.button !== 1)) return;
+    const link = e.target.closest('a[href]');
+    if (!link) return;
+    if (link.origin === location.origin && link.pathname === '/assets/cv/Milad_Rostamian_Research_CV.pdf') {
+      count('cv-download-click');
+    } else if (link.protocol === 'mailto:') count('email-click');
+    else if (link.protocol === 'https:' && links.has(link.hostname)) count(links.get(link.hostname));
+  }
+  document.addEventListener('click', follow, true);
+  document.addEventListener('auxclick', follow, true);
+})();
