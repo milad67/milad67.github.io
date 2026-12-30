@@ -1,0 +1,182 @@
+const lessons = [
+  {
+    id: 'studio-1',
+    title: ['میز کنار پنجره', 'A window table'],
+    level: 'A1',
+    scene: 2,
+    lines: [
+      [
+        100,
+        2959,
+        'Good morning. Is that table by the window free?',
+        'صبح بخیر. اون میز کنار پنجره خالیه؟',
+      ],
+      [3139, 5761, 'Yes, it is. How many people are coming?', 'بله، خالیه. چند نفر هستین؟'],
+      [
+        6046,
+        8863,
+        "Just me and my brother. He's parking the car.",
+        'فقط من و برادرم. داره ماشین رو پارک می‌کنه.',
+      ],
+      [
+        9083,
+        11561,
+        'Would you like two coffees while you wait?',
+        'تا برادرتون بیاد، دو تا قهوه براتون بیارم؟',
+      ],
+      [
+        11856,
+        14911,
+        'One coffee for me, please. My brother prefers tea.',
+        'برای من یه قهوه، لطفاً. برادرم چای رو ترجیح می‌ده.',
+      ],
+      [
+        15091,
+        18540,
+        "So that's a coffee and a tea. I'll bring them over.",
+        'پس یه قهوه و یه چای. الان براتون میارم.',
+      ],
+    ],
+    quiz: {
+      prompt: 'What is the final order?',
+      choices: ['Two coffees', 'Two teas', 'A coffee and a tea'],
+      answer: 2,
+      cue: 5,
+      why: [
+        'پیشخدمت دو قهوه پیشنهاد داد، اما مشتری یک قهوه و یک چای سفارش داد.',
+        'The server suggested two coffees, but the customer asked for one coffee and one tea.',
+      ],
+    },
+  },
+  {
+    id: 'studio-5',
+    title: ['تغییر سکوی قطار', 'A change of platform'],
+    level: 'A2',
+    scene: 5,
+    lines: [
+      [
+        100,
+        3519,
+        'Excuse me, is this the right platform for the train to York?',
+        'ببخشید، قطار یورک از همین سکو حرکت می‌کنه؟',
+      ],
+      [
+        3709,
+        7674,
+        'It was, but the platform has changed. You need platform nine.',
+        'قبلاً از اینجا بود، ولی سکو عوض شده. باید برین سکوی نه.',
+      ],
+      [
+        7849,
+        10377,
+        'The sign over there still says platform five.',
+        'روی اون تابلو هنوز نوشته سکوی پنج.',
+      ],
+      [
+        10522,
+        14021,
+        "That's for the slow train. It stops at every station.",
+        'اون برای قطار معمولیه که آهسته‌تر می‌ره. توی همۀ ایستگاه‌ها توقف می‌کنه.',
+      ],
+      [
+        14206,
+        16920,
+        'I have a meeting at noon. I need the express.',
+        'ساعت دوازده ظهر جلسه دارم. باید با قطار سریع‌السیر برم.',
+      ],
+      [
+        17075,
+        20178,
+        'Then take the stairs, cross the bridge, and turn left.',
+        'پس از پله‌ها برین بالا، از روی پل رد بشین و بپیچین به چپ.',
+      ],
+      [20353, 21705, 'How long have I got?', 'چقدر وقت دارم؟'],
+      [
+        21885,
+        24888,
+        "About ten minutes. You'll make it if you leave now.",
+        'حدود ده دقیقه. الان راه بیفتین، می‌رسین.',
+      ],
+    ],
+    quiz: {
+      prompt: 'Which train leaves from platform five?',
+      choices: ['The slow train', 'The express', 'The last train of the day'],
+      answer: 0,
+      cue: 3,
+      why: [
+        'قطار معمولی از سکوی پنج و قطار سریع‌السیر از سکوی نه حرکت می‌کنه.',
+        'The sign for platform five is for the slow train. The express leaves from platform nine.',
+      ],
+    },
+  },
+  {
+    id: 'studio-68',
+    title: ['نوری در آسمان', 'A light in the sky'],
+    level: 'B1',
+    scene: 195,
+    lines: [
+      [
+        100,
+        4433,
+        'Did you catch that bright light crossing the sky while I was setting up the telescope?',
+        'وقتی داشتم تلسکوپ رو آماده می‌کردم، اون نور درخشان رو دیدی که از آسمون رد شد؟',
+      ],
+      [
+        4588,
+        8444,
+        'I did, and I nearly made a wish. I thought it was a shooting star.',
+        'آره، کم مونده بود آرزو کنم. فکر کردم شهابه.',
+      ],
+      [
+        8584,
+        12824,
+        'For a whole three minutes? It was still moving when I finished setting everything up.',
+        'سه دقیقۀ تمام؟ وقتی کارم تموم شد و همه‌چی آماده بود، هنوز داشت حرکت می‌کرد.',
+      ],
+      [
+        12934,
+        17471,
+        "Fair point, and it didn't flash like the planes that usually fly over the park.",
+        'راست می‌گی، مثل چراغ هواپیماهایی هم که معمولاً از بالای پارک رد می‌شن چشمک نمی‌زد.',
+      ],
+      [
+        17621,
+        21259,
+        'My neighbour sent me a list of times when we can see the space station.',
+        'خانم همسایه‌مون برام یه فهرست از ساعت‌هایی فرستاده که می‌تونیم ایستگاه فضایی رو ببینیم.',
+      ],
+      [
+        21379,
+        25760,
+        "Does tonight's time match what we saw? I got a picture just before nine.",
+        'ساعتی که برای امشب نوشته با وقتی که ما دیدیمش جور درمی‌آد؟ من یه کم قبل از نُه عکس گرفتم.',
+      ],
+      [
+        25900,
+        29487,
+        "It's close, but the list says to look north and we were facing south.",
+        'نزدیکه، ولی توی فهرست گفته رو به شمال نگاه کنیم و ما رو به جنوب بودیم.',
+      ],
+      [
+        29597,
+        34691,
+        "Let's send her the photo with the exact time. She might recognise something we missed.",
+        'بیا عکس رو با ساعت دقیقش براش بفرستیم. شاید چیزی رو تشخیص بده که از چشم ما دور مونده.',
+      ],
+    ],
+    quiz: {
+      prompt: 'Why did the man almost make a wish?',
+      choices: [
+        'He expected to see the space station',
+        'He had finally set up the telescope',
+        'He thought he saw a shooting star',
+      ],
+      answer: 2,
+      cue: 1,
+      why: [
+        'مرد اول فکر کرد شهاب دیده است و برای همین نزدیک بود آرزو کند.',
+        'He thought the bright light was a shooting star. That is why he almost made a wish.',
+      ],
+    },
+  },
+];
