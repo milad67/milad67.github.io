@@ -108,6 +108,12 @@ const faq = [
     'Daanest teaches English. You can choose Persian, Arabic, Turkish, Spanish, French, German or Russian for translations in the app. The web samples include Persian translations.',
   ],
   [
+    'اگه فایل مربی خراب باشه، چطور درستش کنم؟',
+    'How do I fix a damaged coach pack?',
+    'دانست بعد از دانلود، فایل رو با نسخۀ اصلی تطبیق می‌ده. اگه بستۀ قبلی خراب باشه، در «مربی آفلاین» روی «ترمیم بسته» بزن و حجم دانلود رو بررسی کن. فایل قبلی تا تأیید فایل جدید روی گوشی می‌مونه.',
+    'Daanest checks each download against the original file. If a saved pack is damaged, open Offline coach, tap Repair pack and check the download size. The old file stays in place until the new one passes verification.',
+  ],
+  [
     'چطور نسخۀ بتا رو بگیرم؟',
     'How do I get the beta?',
     'روی «دانلود APK» بزن. بعد از دانلود، فایل رو روی گوشی اندرویدی باز کن و نصب یا به‌روزرسانی رو انتخاب کن. برای به‌روزرسانی، بتای قبلی رو پاک نکن.',
@@ -419,7 +425,7 @@ function openDialog(beta) {
   $('#copyresult').textContent = '';
   $('#invite').hidden = !beta;
   $('#dialoghead').textContent = beta
-    ? t('نصب بتای چهارم روی اندروید', 'Install Beta 4 on Android')
+    ? t('نصب بتای هشتم روی اندروید', 'Install Beta 8 on Android')
     : t('حریم خصوصی', 'Privacy');
   const content = beta
     ? [
@@ -457,10 +463,10 @@ function openDialog(beta) {
       return p;
     }),
   );
-  const subject = t('راهنمایی برای نصب بتای چهارم دانست انگلیش', 'Daanest English Beta 4 installation help');
+  const subject = t('راهنمایی برای نصب بتای هشتم دانست انگلیش', 'Daanest English Beta 8 installation help');
   const body = t(
-    'سلام، برای نصب بتای چهارم به راهنمایی نیاز دارم.',
-    'Hi, I need help installing Daanest English Beta 4.',
+    'سلام، برای نصب بتای هشتم به راهنمایی نیاز دارم.',
+    'Hi, I need help installing Daanest English Beta 8.',
   );
   $('#contact').href =
     'mailto:milad.chessmaster@gmail.com?subject=' +
