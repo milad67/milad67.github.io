@@ -92,8 +92,8 @@ const faq = [
   [
     'حجم برنامه و مدل‌های اختیاری چقدره؟',
     'How much do I need to download?',
-    'فایل نصب بتا حدود ۳۶۰ مگابایته. برای مکالمۀ آزاد می‌تونی یکی از دو مربی رو دانلود کنی. حجم بستۀ سریع حدود ۸۰۶ مگابایت و حجم بستۀ پیشرفته حدود ۴٫۵۹ گیگابایته. بستۀ صدای طبیعی هم اختیاریه و ۱٫۰۷ گیگابایت حجم داره.',
-    'The beta installer is about 360 MB. Choose the quick coach (806 MB) or the advanced coach (4.59 GB) for free conversation. An extra natural voice pack is an optional 1.07 GB download.',
+    'فایل نصب بتا حدود ۳۶۶ مگابایته. برای مکالمۀ آزاد می‌تونی یکی از دو مربی رو دانلود کنی. حجم بستۀ سریع حدود ۸۰۶ مگابایت و حجم بستۀ پیشرفته حدود ۴٫۵۹ گیگابایته. بستۀ صدای طبیعی هم اختیاریه و ۱٫۰۷ گیگابایت حجم داره.',
+    'The beta installer is about 366 MB. Choose the quick coach (806 MB) or the advanced coach (4.59 GB) for free conversation. An extra natural voice pack is an optional 1.07 GB download.',
   ],
   [
     'چه گوشی‌ای برای بتا مناسبه؟',
@@ -419,7 +419,7 @@ function openDialog(beta) {
   $('#copyresult').textContent = '';
   $('#invite').hidden = !beta;
   $('#dialoghead').textContent = beta
-    ? t('نصب بتای سوم روی اندروید', 'Install Beta 3 on Android')
+    ? t('نصب بتای چهارم روی اندروید', 'Install Beta 4 on Android')
     : t('حریم خصوصی', 'Privacy');
   const content = beta
     ? [
@@ -453,10 +453,10 @@ function openDialog(beta) {
       return p;
     }),
   );
-  const subject = t('راهنمایی برای نصب بتای سوم دانست انگلیش', 'Daanest English Beta 3 installation help');
+  const subject = t('راهنمایی برای نصب بتای چهارم دانست انگلیش', 'Daanest English Beta 4 installation help');
   const body = t(
-    'سلام، برای نصب بتای سوم به راهنمایی نیاز دارم.',
-    'Hi, I need help installing Daanest English Beta 3.',
+    'سلام، برای نصب بتای چهارم به راهنمایی نیاز دارم.',
+    'Hi, I need help installing Daanest English Beta 4.',
   );
   $('#contact').href =
     'mailto:milad.chessmaster@gmail.com?subject=' +
