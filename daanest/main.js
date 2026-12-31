@@ -438,6 +438,10 @@ function openDialog(beta) {
           'The web demos use prerecorded audio. This site does not request microphone access. Quiz answers are kept in memory only until you reload or close this page.',
         ),
         t(
+          'برای آمار سایت، فقط مجموع روزانهٔ بازدیدها و کلیک روی دکمه‌های دانلود رو بر اساس مسیر کلی ورود و جای دکمه نگه می‌داریم. مرورگر نام رویداد و دستهٔ ورود رو به شمارندهٔ جداگانه در Sites می‌فرسته. شمارنده از کوکی یا شناسهٔ کاربر استفاده نمی‌کنه و آدرس صفحه، نشانی IP یا اطلاعات دستگاه رو در آمار ذخیره نمی‌کنه.',
+          'We keep daily totals of page views and APK link clicks by broad traffic source and button position. Your browser sends the event label and source category to a separate counter on Sites. The counter uses no cookies or user IDs and stores no URLs, IP addresses or device details in its statistics.',
+        ),
+        t(
           'برای دانلود فایل نیازی به ارسال ایمیل نیست. اگر با پشتیبانی تماس بگیری، نشانی و متن ایمیل فقط با ارسال خودت به دست ما می‌رسه.',
           'No email is needed to download the APK. Support receives your address and message only if you send an email.',
         ),
@@ -610,3 +614,48 @@ function supportFromLink() {
 }
 window.addEventListener('hashchange', supportFromLink);
 supportFromLink();
+
+// Fixed labels only. The counter receives no URL, referrer, cookies or user ID.
+(() => {
+  if (location.origin !== 'https://milad67.github.io' ||
+      !/^\/daanest\/(?:index\.html)?$/.test(location.pathname) ||
+      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
+      typeof fetch !== 'function') return;
+  const tag = new URLSearchParams(location.search).get('src');
+  let source = 'direct';
+  if (tag === 'bio' || tag === 'story') source = tag;
+  else if (document.referrer) {
+    try {
+      const host = new URL(document.referrer).hostname;
+      source = /(^|\.)instagram\.com$/i.test(host) ? 'instagram' : 'other';
+    } catch {}
+  }
+  function send(event) {
+    // Analytics must never hold up the direct GitHub download.
+    try {
+      fetch('https://daanest-counts.parhamabedazadc.chatgpt.site/v1/event', {
+        method: 'POST', mode: 'cors', credentials: 'omit', redirect: 'error',
+        referrerPolicy: 'no-referrer', keepalive: true, cache: 'no-store',
+        headers: { 'Content-Type': 'text/plain' }, body: event + '.' + source,
+      }).catch(() => {});
+    } catch {}
+  }
+  function visible() {
+    if (document.visibilityState !== 'visible' || document.prerendering) return;
+    document.removeEventListener('visibilitychange', visible);
+    document.removeEventListener('prerenderingchange', visible);
+    send('view');
+  }
+  document.addEventListener('visibilitychange', visible);
+  document.addEventListener('prerenderingchange', visible);
+  visible();
+  document.querySelectorAll('a[data-beta]').forEach(link => {
+    const count = e => {
+      if (!e.isTrusted || e.defaultPrevented || (e.type === 'auxclick' && e.button !== 1)) return;
+      send(link.classList.contains('navbeta') ? 'apk_nav' :
+           link.classList.contains('outline') ? 'apk_hero' : 'apk_bottom');
+    };
+    link.addEventListener('click', count, { passive: true });
+    link.addEventListener('auxclick', count, { passive: true });
+  });
+})();
