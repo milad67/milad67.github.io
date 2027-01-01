@@ -431,7 +431,7 @@ function openDialog(beta) {
   $('#copyresult').textContent = '';
   $('#invite').hidden = !beta;
   $('#dialoghead').textContent = beta
-    ? t('نصب بتای سیزدهم روی اندروید', 'Install Beta 13 on Android')
+    ? t('نصب بتای چهاردهم روی اندروید', 'Install Beta 14 on Android')
     : t('حریم خصوصی', 'Privacy');
   const content = beta
     ? [
@@ -473,10 +473,10 @@ function openDialog(beta) {
       return p;
     }),
   );
-  const subject = t('راهنمایی برای نصب بتای سیزدهم دانست انگلیش', 'Daanest English Beta 13 installation help');
+  const subject = t('راهنمایی برای نصب بتای چهاردهم دانست انگلیش', 'Daanest English Beta 14 installation help');
   const body = t(
-    'سلام، برای نصب بتای سیزدهم به راهنمایی نیاز دارم.',
-    'Hi, I need help installing Daanest English Beta 13.',
+    'سلام، برای نصب بتای چهاردهم به راهنمایی نیاز دارم.',
+    'Hi, I need help installing Daanest English Beta 14.',
   );
   $('#contact').href =
     'mailto:milad.chessmaster@gmail.com?subject=' +
