@@ -625,6 +625,27 @@ $('#reveal-card').onclick = () => revealCard($('#card-details').hidden);
 $('#copy-card').onclick = () => copySupport(true);
 $('#copy-url').onclick = () => copySupport(false);
 
+// Keep campaign tags and the current visitor's location out of shared links.
+const copySocial = $('#share-social');
+const socialAddress = $('#social-address');
+copySocial.hidden = false;
+copySocial.onclick = async () => {
+  const address = new URL('#social', $('link[rel="canonical"]').href);
+  if (lang) address.searchParams.set('lang', 'en');
+  try {
+    await navigator.clipboard.writeText(address.href);
+    socialAddress.hidden = true;
+    status(t('لینک شبکه‌های دانست کپی شد.', 'Link to Daanest channels copied.'));
+  } catch {
+    socialAddress.value = address.href;
+    socialAddress.hidden = false;
+    socialAddress.focus();
+    socialAddress.select();
+    status(t('لینک رو انتخاب و کپی کن.', 'Select and copy the link.'));
+  }
+};
+$('#lang').addEventListener('click', () => { socialAddress.hidden = true; });
+
 function supportFromLink() {
   if (location.hash === '#support' && !$('#support').open) openSupport();
 }
