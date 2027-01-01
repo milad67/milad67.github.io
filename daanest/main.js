@@ -102,10 +102,16 @@ const faq = [
     'The beta runs on ARM64 phones with Android 7 or later. The quick coach needs at least 4 GB of RAM. The advanced coach needs at least 10 GB. Response times depend on your hardware and available memory.',
   ],
   [
+    'فرق مکالمۀ آزاد و آموزشی چیه؟',
+    'How do Free talk and Learning differ?',
+    'در حالت آزاد می‌تونی بدون وقفه حرف بزنی و آخر گفت‌وگو اصلاحات رو مرور کنی. در حالت آموزشی می‌تونی نکته‌ها رو موقع صحبت ببینی یا با صدای مربی بشنوی.',
+    'In Free talk, you can finish the conversation and review corrections afterward. In Learning, you can see tips or hear the coach explain them as you speak.',
+  ],
+  [
     'ترجمه به چه زبان‌هایی در دسترسه؟',
     'Which translation languages are included?',
-    'دانست برای یادگیری انگلیسیه. برای ترجمه می‌تونی فارسی، عربی، ترکی، اسپانیایی، فرانسوی، آلمانی یا روسی رو انتخاب کنی. نمونه‌های این صفحه ترجمۀ فارسی دارن.',
-    'Daanest teaches English. You can choose Persian, Arabic, Turkish, Spanish, French, German or Russian for translations in the app. The web samples include Persian translations.',
+    'دانست برای یادگیری انگلیسیه. برای ترجمه می‌تونی فارسی، عربی، ترکی، اسپانیایی، فرانسوی، آلمانی یا روسی رو انتخاب کنی. برای ترجمۀ آفلاین پیام‌ها و زیرنویس مربی به فارسی، می‌تونی بستۀ اختیاری گوگل رو یک بار در تنظیمات مکالمه دانلود کنی (حدود ۳۲ مگابایت).',
+    'Daanest teaches English. You can choose Persian, Arabic, Turkish, Spanish, French, German or Russian for translations in the app. For offline Persian translations of coach messages and subtitles, you can download an optional pack from Google in conversation settings (about 32 MB).',
   ],
   [
     'اگه فایل مربی خراب باشه، چطور درستش کنم؟',
@@ -425,7 +431,7 @@ function openDialog(beta) {
   $('#copyresult').textContent = '';
   $('#invite').hidden = !beta;
   $('#dialoghead').textContent = beta
-    ? t('نصب بتای هشتم روی اندروید', 'Install Beta 8 on Android')
+    ? t('نصب بتای سیزدهم روی اندروید', 'Install Beta 13 on Android')
     : t('حریم خصوصی', 'Privacy');
   const content = beta
     ? [
@@ -448,6 +454,10 @@ function openDialog(beta) {
           'We keep daily totals of page views and APK link clicks by broad traffic source and button position. Your browser sends the event label and source category to a separate counter on Sites. The counter uses no cookies or user IDs and stores no URLs, IP addresses or device details in its statistics.',
         ),
         t(
+          'در اپ اندروید، مترجم اختیاری گوگل متن و ترجمه رو روی گوشی پردازش می‌کنه. گوگل آمار استفاده و عملکرد مترجم رو دریافت می‌کنه. دانلود و به‌روزرسانی بسته به اینترنت نیاز داره.',
+          'In the Android app, Google ML Kit translates on your phone. The original text and translation stay on the device. Google receives usage and performance metrics. Downloading or updating the pack requires an internet connection.',
+        ),
+        t(
           'برای دانلود فایل نیازی به ارسال ایمیل نیست. اگر با پشتیبانی تماس بگیری، نشانی و متن ایمیل فقط با ارسال خودت به دست ما می‌رسه.',
           'No email is needed to download the APK. Support receives your address and message only if you send an email.',
         ),
@@ -463,10 +473,10 @@ function openDialog(beta) {
       return p;
     }),
   );
-  const subject = t('راهنمایی برای نصب بتای هشتم دانست انگلیش', 'Daanest English Beta 8 installation help');
+  const subject = t('راهنمایی برای نصب بتای سیزدهم دانست انگلیش', 'Daanest English Beta 13 installation help');
   const body = t(
-    'سلام، برای نصب بتای هشتم به راهنمایی نیاز دارم.',
-    'Hi, I need help installing Daanest English Beta 8.',
+    'سلام، برای نصب بتای سیزدهم به راهنمایی نیاز دارم.',
+    'Hi, I need help installing Daanest English Beta 13.',
   );
   $('#contact').href =
     'mailto:milad.chessmaster@gmail.com?subject=' +
